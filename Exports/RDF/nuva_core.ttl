@@ -7,7 +7,7 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <http://ivci.org/NUVA> a owl:Ontology ;
-    owl:versionInfo "2026-11-02" .
+    owl:versionInfo "2026-11-10" .
 
 nuva:NUVACode a owl:Class ;
     rdfs:label "NUVA Code" ;
@@ -640,9 +640,9 @@ nuva:VAC0080 a owl:Class ;
         "VAC0080"^^xsd:string .
 
 nuva:VAC0082 a owl:Class ;
-    rdfs:label "MenBvac" ;
+    rdfs:label "MENBVAC" ;
     dcterms:created "2021-07-19"^^xsd:date ;
-    dcterms:modified "2026-09-18"^^xsd:date ;
+    dcterms:modified "2026-11-10"^^xsd:date ;
     rdfs:subClassOf nuva:VAC0149 ;
     skos:notation "0082"^^nuva:NUVACode,
         "VAC0082"^^xsd:string .
@@ -13209,10 +13209,10 @@ nuva:VAC0148 a owl:Class ;
         "VAC0148"^^xsd:string .
 
 nuva:VAC0149 a owl:Class ;
-    rdfs:label "Meningococcal B:14:P1.7,16 vaccine, unspecified"@en ;
+    rdfs:label "Meningococcal vaccine with outer membrane vesicle proteins"@en ;
     nuvs:containsValence nuva:VAL026 ;
     dcterms:created "2021-07-19"^^xsd:date ;
-    dcterms:modified "2025-04-15"^^xsd:date ;
+    dcterms:modified "2026-11-10"^^xsd:date ;
     rdfs:subClassOf nuva:Vaccine ;
     skos:notation "0149"^^nuva:NUVACode,
         "VAC0149"^^xsd:string .

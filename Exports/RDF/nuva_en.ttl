@@ -297,8 +297,7 @@
 <http://ivci.org/NUVA/VAC0148> rdfs:label "Leptospirosis vaccine, unspecified"@en ;
     rdfs:comment "Inactivated whole-cell leptospirosis vaccine"@en .
 
-<http://ivci.org/NUVA/VAC0149> rdfs:label "Meningococcal B:14:P1.7,16 vaccine, unspecified"@en ;
-    rdfs:comment "Meningococcal vaccine, serogroup B (outer membrane vesicle protein B:14:P1.7,16)"@en .
+<http://ivci.org/NUVA/VAC0149> rdfs:label "Meningococcal vaccine with outer membrane vesicle proteins"@en .
 
 <http://ivci.org/NUVA/VAC0150> rdfs:label "Meningococcal conjugate vaccine C, unspecified"@en ;
     rdfs:comment "Meningococcal polysaccharide conjugate vaccine, serogroup C"@en .
@@ -2185,8 +2184,6 @@ Other names: TAK-003; DENVAX"""@en .
 <http://ivci.org/NUVA/VAC1088> rdfs:comment "Human rabies immunoglobulin, post-exposure treatment"@en .
 
 <http://ivci.org/NUVA/VAC1089> rdfs:comment "Human anti-hepatitis B immunoglobulin, post-exposure treatment"@en .
-
-<http://ivci.org/NUVA/VAC1090> rdfs:comment "Meningococcal vaccine with outer membrane vesicle proteins"@en .
 
 <http://ivci.org/NUVA/VAC1091> rdfs:comment "Varicella Zoster Immune Globulin (Human)"@en .
 

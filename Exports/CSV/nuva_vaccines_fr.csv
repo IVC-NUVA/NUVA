@@ -1,5 +1,5 @@
 ﻿NUVA,label,comment,type,instanceOf,valences
-VAC0000,#Orphans,Abstract for orphan vaccines,abstract,,
+VAC0000,#Orphelins,Classe abstraite pour les vaccins orphelins,abstract,,
 VAC0001,ACT-HIB,Vaccin conjugué anti-Hemophilus influenzae de type b composé du PRP (polyribosylribitol phosphate) conjugué à l'anatoxine tétanique,real,VAC0345,
 VAC0002,AGRIPPAL,"Vaccin contre la grippe saisonnière inactivé trivalent, cultivé sur oeuf, à antigène de surface",real,VAC0925,
 VAC0003,AVAXIM 160 U,"Vaccin entier inactivé contre l'hépatite A, dose adulte",real,VAC0910,
@@ -78,7 +78,7 @@ VAC0077,IMOVAX Mumps,Vaccin vivant atténué contre les oreillons,real,VAC0153,
 VAC0078,RUDI-ROUVAX,Vaccin vivant atténué contre la rougeole et la rubéole,real,VAC0550,
 VAC0079,ENCEPUR,"Tick-borne encephalitis vaccine, whole-virus inactivated, K23 strain",real,VAC1533,
 VAC0080,BCG PASTEUR,Vaccin contre la tuberculose (vivant atténué),real,VAC0134,
-VAC0082,MenBvac,"Vaccin contre les méningocoques du sérogroupe B (à protéines de vésicules de membrane externe B:14:P1.7,16)",real,VAC0149,
+VAC0082,MENBVAC,"Vaccin contre les méningocoques du sérogroupe B (à protéines de vésicules de membrane externe B:14:P1.7,16)",real,VAC0149,
 VAC0083,SYNFLORIX,"Vaccin pneumococcique polyosidique conjugué, 10-valent, séroptypes 1, 4, 5, 6B, 7F, 9V, 14, 18C, 19F et 23F",real,VAC1233,
 VAC0084,"Vaccin Grippe prépandémique H5N1, sans précision",Vaccin contre la grippe A(H5N1),abstract,,AH5N1
 VAC0085,T POLIO MERIEUX,"Vaccin tétanique (anatoxine) et poliomyélitique (entier inactivé, trivalent)",real,VAC0380,

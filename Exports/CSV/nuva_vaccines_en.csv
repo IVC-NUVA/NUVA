@@ -77,7 +77,7 @@ VAC0077,IMOVAX Mumps,Live attenuated mumps vaccine,real,VAC0153,
 VAC0078,RUDI-ROUVAX,Live attenuated measles and rubella vaccine,real,VAC0550,
 VAC0079,ENCEPUR,"Tick-borne encephalitis vaccine, whole-virus inactivated, K23 strain",real,VAC1533,
 VAC0080,BCG PASTEUR,Tuberculosis vaccine,real,VAC0134,
-VAC0082,MenBvac,"Meningococcal vaccine, serogroup B (outer membrane vesicle protein B:14:P1.7,16)",real,VAC0149,
+VAC0082,MENBVAC,"Meningococcal vaccine, serogroup B (outer membrane vesicle protein B:14:P1.7,16)",real,VAC0149,
 VAC0083,SYNFLORIX,"Pneumococcal polysaccharide conjugate vaccine, 10-valent, seroptypes 1, 4, 5, 6B, 7F, 9V, 14, 18C, 19F and 23F",real,VAC1233,
 VAC0084,"Influenza H5N1 pre-pandemic vaccine, unspecified",Influenza A(H5N1) vaccine,abstract,,AH5N1
 VAC0085,T POLIO MERIEUX,Tetanus toxoid and inactivated polio (trivalent) vaccine,real,VAC0380,
@@ -137,7 +137,7 @@ VAC0145,"Tick-borne encephalitis vaccine, unspecified","Tick-borne encephalitis 
 VAC0146,"Japanese Encephalitis live attenuated vaccine 14-14-2 strain, unspecified","Live attenuated Japanese encephalitis vaccine, 14-14-2 strain",abstract,,JE-LA-14-14-2
 VAC0147,"Influenza A(H1N1)2009 vaccine, unspecified","Influenza A(H1N1)pdm09 pandemic vaccine, inactivated, obtained from egg culture",abstract,,INF-Epdm09
 VAC0148,"Leptospirosis vaccine, unspecified",Inactivated whole-cell leptospirosis vaccine,abstract,,Lepto-wI
-VAC0149,"Meningococcal B:14:P1.7,16 vaccine, unspecified","Meningococcal vaccine, serogroup B (outer membrane vesicle protein B:14:P1.7,16)",abstract,,MenB-OMP
+VAC0149,Meningococcal vaccine with outer membrane vesicle proteins,Meningococcal vaccine with outer membrane vesicle proteins,abstract,,MenB-OMP
 VAC0150,"Meningococcal conjugate vaccine C, unspecified","Meningococcal polysaccharide conjugate vaccine, serogroup C",abstract,,MCV-C
 VAC0151,"Meningococcal A + C vaccine, unspecified","Unconjugated meningococcal polysaccharide vaccine, serogroups A and C",abstract,,MPV-A MPV-C
 VAC0152,"Meningococcal ACWY unconjugated vaccine, unspecified","Unconjugated meningococcal polysaccharide vaccine, serogroups A, C, W and Y",abstract,,MPV-A MPV-C MPV-W MPV-Y

@@ -7,7 +7,7 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <http://ivci.org/NUVA> a owl:Ontology ;
-    owl:versionInfo "2026-11-02"^^xsd:string .
+    owl:versionInfo "2026-11-10"^^xsd:string .
 
 <http://ivci.org/NUVA/#MISS> skos:notation "07"^^<http://ivci.org/NUVA/﻿ATC>,
         "07A"^^<http://ivci.org/NUVA/﻿ATC>,
@@ -540,11 +540,13 @@ nuva:NUVACode a owl:Class ;
     rdfs:subClassOf nuva:Code .
 
 nuva:VAC0000 a owl:Class ;
-    rdfs:label "#Orphans"@en ;
+    rdfs:label "#Orphans"@en,
+        "#Orphelins"@fr ;
     nuvs:containsValence nuva:VAL000 ;
     dcterms:created "2026-09-10"^^xsd:date ;
     dcterms:modified "2026-09-10"^^xsd:date ;
-    rdfs:comment "Abstract for orphan vaccines"@en ;
+    rdfs:comment "Abstract for orphan vaccines"@en,
+        "Classe abstraite pour les vaccins orphelins"@fr ;
     rdfs:subClassOf nuva:Vaccine ;
     skos:notation "0000"^^nuva:NUVACode,
         "VAC0000"^^xsd:string .
@@ -3238,9 +3240,9 @@ nuva:VAC0080 a owl:Class ;
         "VAC0080"^^xsd:string .
 
 nuva:VAC0082 a owl:Class ;
-    rdfs:label "MenBvac"^^xsd:string ;
+    rdfs:label "MENBVAC"^^xsd:string ;
     dcterms:created "2021-07-19"^^xsd:date ;
-    dcterms:modified "2026-09-18"^^xsd:date ;
+    dcterms:modified "2026-11-10"^^xsd:date ;
     rdfs:comment "Meningococcal vaccine, serogroup B (outer membrane vesicle protein B:14:P1.7,16)"@en,
         "Vaccin contre les méningocoques du sérogroupe B (à protéines de vésicules de membrane externe B:14:P1.7,16)"@fr ;
     rdfs:subClassOf nuva:VAC0149 ;
@@ -17580,8 +17582,7 @@ nuva:VAC1090 a owl:Class ;
     rdfs:label "MENZB"^^xsd:string ;
     dcterms:created "2024-05-15"^^xsd:date ;
     dcterms:modified "2026-09-18"^^xsd:date ;
-    rdfs:comment "Meningococcal vaccine with outer membrane vesicle proteins"@en,
-        "Vaccin contre les méningocoques du sérogroupe B (à protéines de vésicules de membrane externe)"@fr ;
+    rdfs:comment "Vaccin contre les méningocoques du sérogroupe B (à protéines de vésicules de membrane externe)"@fr ;
     rdfs:subClassOf nuva:VAC0149 ;
     skos:notation "1090"^^nuva:NUVACode,
         "3431002000103"^^<http://ivci.org/NUVA/﻿SCT_NUVA>,
@@ -22649,7 +22650,6 @@ nuva:VAC1240 a owl:Class ;
     dcterms:modified "2026-09-07"^^xsd:date ;
     rdfs:subClassOf nuva:Vaccine ;
     skos:notation "1240"^^nuva:NUVACode,
-        "63"^^<http://ivci.org/NUVA/﻿CVX>,
         "5001002000100"^^<http://ivci.org/NUVA/﻿SCT_NUVA>,
         "VAC1240"^^xsd:string .
 
@@ -23379,7 +23379,8 @@ nuva:VAC1555 a owl:Class ;
         "VAC1555"^^xsd:string .
 
 nuva:VAL000 a owl:Class ;
-    rdfs:label "Parent for deprecated valences"@en ;
+    rdfs:label "Parent for deprecated valences"@en,
+        "Parent pour les valences dépréciées"@fr ;
     dcterms:created "2026-09-10"^^xsd:date ;
     dcterms:modified "2026-09-10"^^xsd:date ;
     rdfs:subClassOf nuva:Valence ;
@@ -26193,17 +26194,16 @@ nuva:VAC0148 a owl:Class ;
 nuva:VAC0149 a owl:Class ;
     rdfs:label "Meningococcal B:14:P1.7,16 vaccine, unspecified"@de,
         "Meningococcal B:14:P1.7,16 vaccine, unspecified"@el,
-        "Meningococcal B:14:P1.7,16 vaccine, unspecified"@en,
+        "Meningococcal vaccine with outer membrane vesicle proteins"@en,
         "Vaccin Méningocoque B:14:P1.7,16, sans précision"@fr,
         "Meningococcal B:14:P1.7,16 vaccine, unspecified"@lv,
         "Meningococcal B:14:P1.7,16 vaccine, unspecified"@pl,
         "Meningococcal B:14:P1.7,16 vaccine, unspecified"@pt ;
     nuvs:containsValence nuva:VAL026 ;
     dcterms:created "2021-07-19"^^xsd:date ;
-    dcterms:modified "2025-04-15"^^xsd:date ;
+    dcterms:modified "2026-11-10"^^xsd:date ;
     rdfs:comment "Meningokokken-B-Impfstoff (Vesikelprotein der äußeren Membran B:14:P1.7,16)"@de,
         "Εμβόλιο κατά του μηνιγγιτιδόκοκκου Β (πρωτεΐνη κυστιδίου εξωτερικής μεμβράνης B:14:P1.7,16)"@el,
-        "Meningococcal vaccine, serogroup B (outer membrane vesicle protein B:14:P1.7,16)"@en,
         "Vaccin contre les méningocoques du sérogroupe B (à protéines de vésicules de membrane externe B:14:P1.7,16)"@fr,
         "B meningokoka vakcīna (ārējās membrānas vezikulas proteīns B:14:P1.7,16)"@lv,
         "Szczepionka meningokokowa B (białko pęcherzyka błony zewnętrznej B:14:P1.7,16)"@pl,
@@ -26211,6 +26211,7 @@ nuva:VAC0149 a owl:Class ;
     rdfs:subClassOf nuva:Vaccine ;
     skos:notation "0149"^^nuva:NUVACode,
         "07AH06"^^<http://ivci.org/NUVA/﻿ATC>,
+        "63"^^<http://ivci.org/NUVA/﻿CVX>,
         "M9GJ1"^^<http://ivci.org/NUVA/﻿ICD11>,
         "561002000104"^^<http://ivci.org/NUVA/﻿SCT_NUVA>,
         "VAC0149"^^xsd:string .
