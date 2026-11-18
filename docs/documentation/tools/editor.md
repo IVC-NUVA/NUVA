@@ -14,6 +14,8 @@ The NUVA editor is a tool proposed to the core maintener and the contributors to
   
 It is available as an [online tool](/), but can also be replicated to another server or to the local file systems simply by copying the files from the [GitHub repository](github.md) folder `docs`.
 
+[See video demonstration](https://youtu.be/E6UmHhhQajs).
+
 The editor has:
   - a landing tab Usage, referencing this documentation.
   - an [editing tab for Vaccines](ed_vaccines.md)
