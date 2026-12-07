@@ -3061,6 +3061,17 @@ fr:
     VAC1561C: Vaccin recombinant contre l'hépatite B, dose pédiatrique
     VAC0000C: Classe abstraite pour les vaccins orphelins
     VAC0000L: '#Orphelins'
+    VAC1551C: Vaccin pneumococcique polyosidique conjugué, 13-valent, adsorbé, 
+      sérotypes 1, 3, 4 , 5, 6A, 6B, 7F, 9V, 14, 18C, 19A, 19F et 23F
+    VAC1562C: Vaccin Poliomyélite oral monovalent type 2 - nOPV2, sans précision
+    VAC1562L: Vaccin Poliomyélite oral monovalent type 2 - nOPV2, sans précision
+    VAC1563C: Vaccin pneumocoque polyosidique conjugué, 14-valent, sérotypes 1, 
+      3, 4, 5, 6B, 7F, 9V, 14, 18C, 19A, 19F, 23F, 22F et 33F
+    VAC1564L: Vaccin pneumococcique polyosidique non conjugué, 14-valent, 
+      sérotypes 1, 2, 3, 4, 6A, 7F, 8, 9N, 12F, 14, 18C, 19F, 23F
+    VAC1565L: Vaccin variole, sans précision
+    VAC1566L: Vaccin pneumocoque polyosidique conjugué, 14-valent, sérotypes 1, 
+      3, 4, 5, 6B, 7F, 9V, 14, 18C, 19A, 19F, 22F, 23F et 33F
   valence:
     VAL001L: Valence grippe, trivalente, vivante atténuée, dose normale
     VAL002L: Valence typhoïde, conjuguée, antigène capsulaire polyosidique Vi 
@@ -3691,3 +3702,8 @@ fr:
     VAL450L: Valence Cancers épidermoïdes de la tête et du cou non liés au 
       papillomavirus, non précisé
     VAL000L: Parent pour les valences dépréciées
+    VAL451L: Valence poliomyélite, vivante atténuée, nouvelle génération, orale,
+      monovalente, sans précision
+    VAL452L: Valence poliomyélite, vivante atténuée, nouvelle génération, orale,
+      monovalente, type 2
+    VAL453L: Valence pneumocoque, polyosidique non conjuguée, sérotype 25F
