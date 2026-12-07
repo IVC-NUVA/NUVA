@@ -2584,9 +2584,8 @@
       inactivated), paediatric
     VAC1550L: Tick-borne encephalitis vaccine, whole-virus inactivated, K23 strain,
       0,25 mL
-    VAC1551L: Pneumococcal unconjugated polysaccharide vaccine, 23-valent, serotypes
-      1, 2, 3, 4, 5, 6B, 7F, 8, 9N, 9V, 10A, 11A, 12F, 14, 15B, 17F, 18C, 19A, 19F,
-      20, 22F, 23F and 33F
+    VAC1551C: Pneumococcal polysaccharide conjugate vaccine, 13-valent, adsorbed,
+      serotypes 1, 3, 4 , 5, 6A, 6B, 7F, 9V, 14, 18C, 19A, 19F and 23F
     VAC1552L: Diphtheria vaccine (anatoxin, standard dose), tetanus vaccine (anatoxin)
       and hepatitis B vaccine
     VAC1553L: "Urinary tract infections vaccine, Escherichia coli, Klebsiella pneumoni\xE6\
@@ -2600,6 +2599,16 @@
       Vibrio cholerae O1 (classical and El Tor) and O139
     VAC1560C: Recombinant hepatitis B vaccine, adult dose
     VAC1561C: Recombinant hepatitis B vaccine, paediatric dose
+    VAC1562C: "Monovalent oral polio vaccine, type 2 \u2013 nOPV2, unspecified"
+    VAC1562L: Poliomyelitis nOPV2 Sabin monovalent oral vaccine type 2, unspecified
+    VAC1563C: Pneumococcal conjugated polysaccharide vaccine, 14-valent, serotypes
+      1, 3, 4, 5, 6B, 7F, 9V, 14, 18C, 19A, 19F, 23F, 22F and 33F
+    VAC1564L: Pneumococcal unconjugated polysaccharide vaccine, 23-valent, serotypes
+      1, 2, 3, 4, 5, 6B, 7F, 8, 9N, 9V, 10A, 11A, 12F, 14, 15B, 17F, 18C, 19A, 19F,
+      20, 22F, 23F, 25F and 33F
+    VAC1565L: Smallpox vaccine, unspecified
+    VAC1566L: Pneumococcal conjugated polysaccharide vaccine, 14-valent, serotypes
+      1, 3, 4, 5, 6B, 7F, 9V, 14, 18C, 19A, 19F, 22F, 23F and 33F
   valence:
     VAL000L: Parent for deprecated valences
     VAL001L: Influenza valence, trivalent, live attenuated, standard dose
@@ -3192,3 +3201,8 @@
     VAL449L: Influenza valence, RNA-based, trivalent, unspecified
     VAL450L: Non-HPV-related squamous cell carcinomas of the head and neck valence,
       unspecified
+    VAL451L: Polio valence, live attenuated, new generation, oral, monovalent, no
+      further details given
+    VAL452L: Valence poliomyelitis, live attenuated, new generation, oral, monovalent,
+      type 2
+    VAL453L: Pneumococcal valence, polysaccharide unconjugated, serotype 25F

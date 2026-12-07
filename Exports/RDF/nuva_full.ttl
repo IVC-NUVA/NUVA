@@ -7,7 +7,7 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <http://ivci.org/NUVA> a owl:Ontology ;
-    owl:versionInfo "2026-11-10"^^xsd:string .
+    owl:versionInfo "2026-12-07"^^xsd:string .
 
 <http://ivci.org/NUVA/#MISS> skos:notation "07"^^<http://ivci.org/NUVA/﻿ATC>,
         "07A"^^<http://ivci.org/NUVA/﻿ATC>,
@@ -2482,7 +2482,6 @@ nuva:VAC0051 a owl:Class ;
         "835244"^^<http://ivci.org/NUVA/﻿INFARMED>,
         "241002000106"^^<http://ivci.org/NUVA/﻿SCT_NUVA>,
         "5"^^<http://ivci.org/NUVA/﻿SWISSLEGACY>,
-        "36"^^<http://ivci.org/NUVA/﻿SWISSMEDIC>,
         "VAC0051"^^xsd:string .
 
 nuva:VAC0052 a owl:Class ;
@@ -2932,6 +2931,7 @@ nuva:VAC0062 a owl:Class ;
         "894555"^^<http://ivci.org/NUVA/﻿INFARMED>,
         "891463009159"^^<http://ivci.org/NUVA/﻿NTIN>,
         "381002000105"^^<http://ivci.org/NUVA/﻿SCT_NUVA>,
+        "0051"^^<http://ivci.org/NUVA/﻿SWISSMEDIC>,
         "4"^^<http://ivci.org/NUVA/﻿THL>,
         "VAC0062"^^xsd:string .
 
@@ -9370,6 +9370,7 @@ nuva:VAC0523 a owl:Class ;
         "1228976"^^<http://ivci.org/NUVA/﻿PZN>,
         "601002000100"^^<http://ivci.org/NUVA/﻿SCT_NUVA>,
         "5387"^^<http://ivci.org/NUVA/﻿SWISSMEDIC>,
+        "5728"^^<http://ivci.org/NUVA/﻿SWISSMEDIC>,
         "88"^^<http://ivci.org/NUVA/﻿THL>,
         "VAC0523"^^xsd:string .
 
@@ -10369,9 +10370,9 @@ nuva:VAC0579 a owl:Class ;
         "VAC0579"^^xsd:string .
 
 nuva:VAC0580 a owl:Class ;
-    rdfs:label "CLAIRYG"^^xsd:string ;
+    rdfs:label "CLAIRYG 100 mg/mL"^^xsd:string ;
     dcterms:created "2021-07-19"^^xsd:date ;
-    dcterms:modified "2026-09-18"^^xsd:date ;
+    dcterms:modified "2026-12-07"^^xsd:date ;
     rdfs:comment "Measles immunoglobulin, human origin"@en,
         "Immunoglobuline contre la rougeole, origine humaine"@fr ;
     rdfs:subClassOf nuva:VAC0862 ;
@@ -15284,9 +15285,9 @@ nuva:VAC0928 a owl:Class ;
         "VAC0928"^^xsd:string .
 
 nuva:VAC0930 a owl:Class ;
-    rdfs:label "Ad5-nCoV COVID-19 INHALATION VACCINE"^^xsd:string ;
+    rdfs:label "CONVIDECIA AIR"^^xsd:string ;
     dcterms:created "2022-05-06"^^xsd:date ;
-    dcterms:modified "2026-09-18"^^xsd:date ;
+    dcterms:modified "2026-12-07"^^xsd:date ;
     rdfs:comment "COVID-19 vaccine, non-replicating viral vector, adenovirus type 5, for inhalation"@en,
         "Vaccin anti-covid 19 à vecteur viral non réplicatif, adénovirus de type 5, pour inhalation"@fr ;
     rdfs:subClassOf nuva:VAC1135 ;
@@ -17582,7 +17583,6 @@ nuva:VAC1090 a owl:Class ;
     rdfs:label "MENZB"^^xsd:string ;
     dcterms:created "2024-05-15"^^xsd:date ;
     dcterms:modified "2026-09-18"^^xsd:date ;
-    rdfs:comment "Vaccin contre les méningocoques du sérogroupe B (à protéines de vésicules de membrane externe)"@fr ;
     rdfs:subClassOf nuva:VAC0149 ;
     skos:notation "1090"^^nuva:NUVACode,
         "3431002000103"^^<http://ivci.org/NUVA/﻿SCT_NUVA>,
@@ -18360,10 +18360,10 @@ nuva:VAC1284 a owl:Class ;
 nuva:VAC1285 a owl:Class ;
     rdfs:label "NOPV2"^^xsd:string ;
     dcterms:created "2025-03-04"^^xsd:date ;
-    dcterms:modified "2026-09-18"^^xsd:date ;
+    dcterms:modified "2026-12-07"^^xsd:date ;
     rdfs:comment "Polio vaccine (live attenuated, monovalent) against polioviruses type 2, oral"@en,
         "Vaccin poliomyélitique (vivant atténué, monovalent) contre les poliovirus 2, par voie orale"@fr ;
-    rdfs:subClassOf nuva:VAC0852 ;
+    rdfs:subClassOf nuva:VAC1562 ;
     skos:notation "1285"^^nuva:NUVACode,
         "5681002000100"^^<http://ivci.org/NUVA/﻿SCT_NUVA>,
         "VAC1285"^^xsd:string .
@@ -18622,10 +18622,10 @@ nuva:VAC1308 a owl:Class ;
 nuva:VAC1309 a owl:Class ;
     rdfs:label "NOVEL ORAL (nOPV) TYPE 2 BIOLOGICAL E. LTD"^^xsd:string ;
     dcterms:created "2025-03-12"^^xsd:date ;
-    dcterms:modified "2026-09-18"^^xsd:date ;
+    dcterms:modified "2026-12-07"^^xsd:date ;
     rdfs:comment "Polio vaccine (live attenuated, monovalent) against polioviruses type 2, oral"@en,
         "Vaccin poliomyélitique (vivant atténué, monovalent) contre les poliovirus 2, par voie orale"@fr ;
-    rdfs:subClassOf nuva:VAC0852 ;
+    rdfs:subClassOf nuva:VAC1562 ;
     skos:notation "1309"^^nuva:NUVACode,
         "5941002000102"^^<http://ivci.org/NUVA/﻿SCT_NUVA>,
         "VAC1309"^^xsd:string .
@@ -18863,6 +18863,7 @@ nuva:VAC1331 a owl:Class ;
         "62556-01"^^<http://ivci.org/NUVA/﻿CTI-EXTEND>,
         "U-1-24-1806-001"^^<http://ivci.org/NUVA/﻿EU-NUMBER>,
         "6181002000102"^^<http://ivci.org/NUVA/﻿SCT_NUVA>,
+        "9948"^^<http://ivci.org/NUVA/﻿SWISSMEDIC>,
         "VAC1331"^^xsd:string .
 
 nuva:VAC1332 a owl:Class ;
@@ -18932,6 +18933,7 @@ nuva:VAC1335 a owl:Class ;
         "62557-01"^^<http://ivci.org/NUVA/﻿CTI-EXTEND>,
         "U-1-24-1807-001"^^<http://ivci.org/NUVA/﻿EU-NUMBER>,
         "6251002000102"^^<http://ivci.org/NUVA/﻿SCT_NUVA>,
+        "9941"^^<http://ivci.org/NUVA/﻿SWISSMEDIC>,
         "VAC1335"^^xsd:string .
 
 nuva:VAC1336 a owl:Class ;
@@ -20093,8 +20095,8 @@ nuva:VAC1461 a owl:Class ;
 nuva:VAC1462 a owl:Class ;
     rdfs:label "PNU-IMUNE 14"^^xsd:string ;
     dcterms:created "2025-07-30"^^xsd:date ;
-    dcterms:modified "2026-10-04"^^xsd:date ;
-    rdfs:subClassOf nuva:VAC1551 ;
+    dcterms:modified "2026-12-07"^^xsd:date ;
+    rdfs:subClassOf nuva:VAC1564 ;
     skos:notation "1462"^^nuva:NUVACode,
         "VAC1462"^^xsd:string .
 
@@ -20183,6 +20185,7 @@ nuva:VAC1469 a owl:Class ;
     skos:notation "1469"^^nuva:NUVACode,
         "34"^^<http://ivci.org/NUVA/﻿CVX>,
         "0777-400"^^<http://ivci.org/NUVA/﻿NDC>,
+        "0272"^^<http://ivci.org/NUVA/﻿SWISSMEDIC>,
         "VAC1469"^^xsd:string .
 
 nuva:VAC1474 a owl:Class ;
@@ -20673,6 +20676,7 @@ nuva:VAC1520 a owl:Class ;
         "Vaccin à ARNm contre la covid 19, subvariant Omicron XFG, 30 microgrammes, adulte (+ 12 ans)"@fr ;
     rdfs:subClassOf nuva:VAC1522 ;
     skos:notation "1520"^^nuva:NUVACode,
+        "0893"^^<http://ivci.org/NUVA/﻿SWISSMEDIC>,
         "VAC1520"^^xsd:string .
 
 nuva:VAC1523 a owl:Class ;
@@ -20713,7 +20717,18 @@ nuva:VAC1530 a owl:Class ;
     dcterms:modified "2026-09-18"^^xsd:date ;
     rdfs:subClassOf nuva:VAC1531 ;
     skos:notation "1530"^^nuva:NUVACode,
+        "0847"^^<http://ivci.org/NUVA/﻿SWISSMEDIC>,
         "VAC1530"^^xsd:string .
+
+nuva:VAC1551 a owl:Class ;
+    rdfs:label "IPNEUCIA"^^xsd:string,
+        "Vaccin pneumococcique polyosidique non conjugué, 23-valent, sérotypes 1, 2, 3, 4, 5, 6B, 7F, 8, 9N, 9V, 10A, 11A, 12F, 14, 15B, 17F, 18C, 19A, 19F, 20, 22F, 23F et 33F"@fr ;
+    dcterms:created "2026-09-22"^^xsd:date ;
+    dcterms:modified "2026-12-07"^^xsd:date ;
+    rdfs:comment "Pneumococcal polysaccharide conjugate vaccine, 13-valent, adsorbed, serotypes 1, 3, 4 , 5, 6A, 6B, 7F, 9V, 14, 18C, 19A, 19F and 23F"@en ;
+    rdfs:subClassOf nuva:VAC0997 ;
+    skos:notation "1551"^^nuva:NUVACode,
+        "VAC1551"^^xsd:string .
 
 nuva:VAC1554 a owl:Class ;
     rdfs:label "VAXRABEO"^^xsd:string ;
@@ -20782,6 +20797,24 @@ nuva:VAC1561 a owl:Class ;
     rdfs:subClassOf nuva:VAC0914 ;
     skos:notation "1561"^^nuva:NUVACode,
         "VAC1561"^^xsd:string .
+
+nuva:VAC1563 a owl:Class ;
+    rdfs:label "PNEUBEVAX 14"^^xsd:string ;
+    dcterms:created "2026-11-18"^^xsd:date ;
+    dcterms:modified "2026-12-07"^^xsd:date ;
+    rdfs:comment "Pneumococcal conjugated polysaccharide vaccine, 14-valent, serotypes 1, 3, 4, 5, 6B, 7F, 9V, 14, 18C, 19A, 19F, 23F, 22F and 33F"@en ;
+    rdfs:subClassOf nuva:VAC1566 ;
+    skos:notation "1563"^^nuva:NUVACode,
+        "VAC1563"^^xsd:string .
+
+nuva:VAC1565 a owl:Class ;
+    rdfs:label "Smallpox vaccine, unspecified"@en ;
+    nuvs:containsValence nuva:VAL418 ;
+    dcterms:created "2026-11-26"^^xsd:date ;
+    dcterms:modified "2026-12-07"^^xsd:date ;
+    rdfs:subClassOf nuva:Vaccine ;
+    skos:notation "1565"^^nuva:NUVACode,
+        "VAC1565"^^xsd:string .
 
 nuva:VAL120 a owl:Class ;
     rdfs:label "Meningokokken, nicht konjugiertes Polysaccharid, polyvalent"@de,
@@ -21509,46 +21542,6 @@ nuva:VAC0944 a owl:Class ;
         "001000221103"^^<http://ivci.org/NUVA/﻿SNOMED-CT>,
         "181000221101"^^<http://ivci.org/NUVA/﻿SNOMED-CT>,
         "VAC0944"^^xsd:string .
-
-nuva:VAC0997 a owl:Class ;
-    rdfs:label "13-valenter Konjugatimpfstoff gegen Pneumokokken, nicht näher bezeichnet"@de,
-        "Πνευμονιόκοκκο 13-δύναμο συζευγμένο εμβόλιο, απροσδιόριστο"@el,
-        "Pneumococcal 13-valent conjugate vaccine, unspecified"@en,
-        "Vaccin Pneumocoque conjugué 13-valent, sans précision"@fr,
-        "13-valentā konjugāta pneimokoku vakcīna, neprecizēta"@lv,
-        "13-walentna szczepionka skoniugowana przeciwko pneumokokom, nieokreślona"@pl,
-        "Vacina pneumocócica conjugada 13-valente, não especificada"@pt ;
-    nuvs:containsValence nuva:VAL186,
-        nuva:VAL187,
-        nuva:VAL188,
-        nuva:VAL189,
-        nuva:VAL190,
-        nuva:VAL191,
-        nuva:VAL192,
-        nuva:VAL194,
-        nuva:VAL198,
-        nuva:VAL200,
-        nuva:VAL201,
-        nuva:VAL202,
-        nuva:VAL204 ;
-    dcterms:created "2022-07-26"^^xsd:date ;
-    dcterms:modified "2024-04-15"^^xsd:date ;
-    rdfs:comment "13-valenter Pneumokokken-Konjugatimpfstoff, adsorbiert, Serotypen 1, 3, 4, 5, 6A, 6B, 7F, 9V, 14, 18C, 19A, 19F und 23F"@de,
-        "13-δύναμο συζευγμένο εμβόλιο πνευμονιόκοκκου, προσροφημένο, ορότυποι 1, 3, 4, 5, 6A, 6B, 7F, 9V, 14, 18C, 19A, 19F και 23F"@el,
-        "Pneumococcal polysaccharide conjugate vaccine, 13-valent, adsorbed, serotypes 1, 3, 4, 5, 6A, 6B, 7F, 9V, 14, 18C, 19A, 19F and 23F"@en,
-        "Vaccin pneumococcique polyosidique conjugué, 13-valent, adsorbé, sérotypes 1, 3, 4 , 5, 6A, 6B, 7F, 9V, 14, 18C, 19A, 19F et 23F"@fr,
-        "13-valenta pneimokoku konjugētā vakcīna, adsorbēta, 1., 3., 4., 5., 6.A, 6.A, 6.B, 7.F, 9.V, 14., 18.C, 19.A, 19.F un 23.F serotips"@lv,
-        "13-walentna pneumokokowa szczepionka skoniugowana, adsorbowana, serotypy 1, 3, 4, 5, 6A, 6B, 7F, 9V, 14, 18C, 19A, 19F i 23F"@pl,
-        "13-valente vacina conjugada pneumocócica, adsorvida, serótipos 1, 3, 4, 5, 6A, 6B, 7F, 9V, 14, 18C, 19A, 19F e 23F"@pt ;
-    rdfs:subClassOf nuva:Vaccine ;
-    skos:notation "0997"^^nuva:NUVACode,
-        "0670"^^<http://ivci.org/NUVA/﻿CPT>,
-        "48964007"^^<http://ivci.org/NUVA/﻿CVC>,
-        "33"^^<http://ivci.org/NUVA/﻿CVX>,
-        "M9G97"^^<http://ivci.org/NUVA/﻿ICD11>,
-        "1971002000106"^^<http://ivci.org/NUVA/﻿SCT_NUVA>,
-        "1451000087105"^^<http://ivci.org/NUVA/﻿SNOMED-CT>,
-        "VAC0997"^^xsd:string .
 
 nuva:VAC1044 a owl:Class ;
     rdfs:label "COVID-19-Impfstoff, ganzes Virion inaktiviert, nicht spezifiziert"@de,
@@ -23319,29 +23312,6 @@ nuva:VAC1550 a owl:Class ;
     skos:notation "1550"^^nuva:NUVACode,
         "VAC1550"^^xsd:string .
 
-nuva:VAC1551 a owl:Class ;
-    rdfs:label "Pneumococcal unconjugated polysaccharide vaccine, 23-valent, serotypes 1, 2, 3, 4, 5, 6B, 7F, 8, 9N, 9V, 10A, 11A, 12F, 14, 15B, 17F, 18C, 19A, 19F, 20, 22F, 23F and 33F"@en,
-        "Vaccin pneumococcique polyosidique non conjugué, 23-valent, sérotypes 1, 2, 3, 4, 5, 6B, 7F, 8, 9N, 9V, 10A, 11A, 12F, 14, 15B, 17F, 18C, 19A, 19F, 20, 22F, 23F et 33F"@fr ;
-    nuvs:containsValence nuva:VAL206,
-        nuva:VAL207,
-        nuva:VAL208,
-        nuva:VAL209,
-        nuva:VAL210,
-        nuva:VAL211,
-        nuva:VAL212,
-        nuva:VAL213,
-        nuva:VAL214,
-        nuva:VAL218,
-        nuva:VAL219,
-        nuva:VAL223,
-        nuva:VAL225,
-        nuva:VAL232 ;
-    dcterms:created "2026-09-22"^^xsd:date ;
-    dcterms:modified "2026-10-04"^^xsd:date ;
-    rdfs:subClassOf nuva:Vaccine ;
-    skos:notation "1551"^^nuva:NUVACode,
-        "VAC1551"^^xsd:string .
-
 nuva:VAC1552 a owl:Class ;
     rdfs:label "Diphtheria vaccine (anatoxin, standard dose), tetanus vaccine (anatoxin) and hepatitis B vaccine"@en,
         "Vaccin diphtérique (anatoxine, dose standard), tétanique (anatoxine) et hépatite B"@fr ;
@@ -23377,6 +23347,50 @@ nuva:VAC1555 a owl:Class ;
     rdfs:subClassOf nuva:Vaccine ;
     skos:notation "1555"^^nuva:NUVACode,
         "VAC1555"^^xsd:string .
+
+nuva:VAC1564 a owl:Class ;
+    rdfs:label "Pneumococcal unconjugated polysaccharide vaccine, 23-valent, serotypes 1, 2, 3, 4, 5, 6B, 7F, 8, 9N, 9V, 10A, 11A, 12F, 14, 15B, 17F, 18C, 19A, 19F, 20, 22F, 23F, 25F and 33F"@en ;
+    nuvs:containsValence nuva:VAL206,
+        nuva:VAL207,
+        nuva:VAL208,
+        nuva:VAL209,
+        nuva:VAL212,
+        nuva:VAL213,
+        nuva:VAL214,
+        nuva:VAL218,
+        nuva:VAL219,
+        nuva:VAL223,
+        nuva:VAL225,
+        nuva:VAL228,
+        nuva:VAL232,
+        nuva:VAL453 ;
+    dcterms:created "2026-11-20"^^xsd:date ;
+    dcterms:modified "2026-12-07"^^xsd:date ;
+    rdfs:subClassOf nuva:Vaccine ;
+    skos:notation "1564"^^nuva:NUVACode,
+        "VAC1564"^^xsd:string .
+
+nuva:VAC1566 a owl:Class ;
+    rdfs:label "Pneumococcal conjugated polysaccharide vaccine, 14-valent, serotypes 1, 3, 4, 5, 6B, 7F, 9V, 14, 18C, 19A, 19F, 22F, 23F and 33F"@en ;
+    nuvs:containsValence nuva:VAL186,
+        nuva:VAL187,
+        nuva:VAL188,
+        nuva:VAL189,
+        nuva:VAL191,
+        nuva:VAL192,
+        nuva:VAL194,
+        nuva:VAL198,
+        nuva:VAL200,
+        nuva:VAL201,
+        nuva:VAL202,
+        nuva:VAL203,
+        nuva:VAL204,
+        nuva:VAL205 ;
+    dcterms:created "2026-12-07"^^xsd:date ;
+    dcterms:modified "2026-12-07"^^xsd:date ;
+    rdfs:subClassOf nuva:Vaccine ;
+    skos:notation "1566"^^nuva:NUVACode,
+        "VAC1566"^^xsd:string .
 
 nuva:VAL000 a owl:Class ;
     rdfs:label "Parent for deprecated valences"@en,
@@ -24488,6 +24502,20 @@ nuva:VAL180 a owl:Class ;
     rdfs:subClassOf nuva:VAL303 ;
     skos:altLabel "COVID-mRNA-S-ORI-100"@en ;
     skos:notation "VAL180"^^xsd:string .
+
+nuva:VAL210 a owl:Class ;
+    rdfs:label "Pneumokokken-Polysaccharid-Impfstoff, unkonjugiert, Serotyp 5"@de,
+        "Πνευμονιοκοκκικό πολυσακχαριδικό μη συζευγμένο εμβόλιο, ορότυπος 5"@el,
+        "Pneumococcal valence, polysaccharide unconjugated, serotype 5"@en,
+        "Valence pneumocoque, polyosidique non conjuguée, sérotype 5"@fr,
+        "Pneimokoku polisaharīdu nekonjugētā vakcīna, 5. serotips"@lv,
+        "Pneumokokowa polisacharydowa szczepionka nieskoniugowana, serotyp 5"@pl,
+        "Vacina não conjugada de polissacarídeo pneumocócico, serotipo 5"@pt ;
+    dcterms:created "2022-03-28"^^xsd:date ;
+    dcterms:modified "2025-04-29"^^xsd:date ;
+    rdfs:subClassOf nuva:VAL185 ;
+    skos:altLabel "PPSV-05"@en ;
+    skos:notation "VAL210"^^xsd:string .
 
 nuva:VAL215 a owl:Class ;
     rdfs:label "Pneumokokken-Polysaccharid-Impfstoff, unkonjugiert, Serotyp 9V"@de,
@@ -26115,6 +26143,30 @@ nuva:VAL450 a owl:Class ;
     skos:altLabel "HNSCC-HPVneg"@en ;
     skos:notation "VAL450"^^xsd:string .
 
+nuva:VAL451 a owl:Class ;
+    rdfs:label "Polio valence, live attenuated, new generation, oral, monovalent, no further details given"@en ;
+    dcterms:created "2026-11-17"^^xsd:date ;
+    dcterms:modified "2026-12-07"^^xsd:date ;
+    rdfs:subClassOf nuva:VAL042 ;
+    skos:altLabel "nOPV"@en ;
+    skos:notation "VAL451"^^xsd:string .
+
+nuva:VAL452 a owl:Class ;
+    rdfs:label "Valence poliomyelitis, live attenuated, new generation, oral, monovalent, type 2"@en ;
+    dcterms:created "2026-11-17"^^xsd:date ;
+    dcterms:modified "2026-12-07"^^xsd:date ;
+    rdfs:subClassOf nuva:VAL451 ;
+    skos:altLabel "nOPV2"@en ;
+    skos:notation "VAL452"^^xsd:string .
+
+nuva:VAL453 a owl:Class ;
+    rdfs:label "Pneumococcal valence, polysaccharide unconjugated, serotype 25F"@en ;
+    dcterms:created "2026-11-20"^^xsd:date ;
+    dcterms:modified "2026-12-07"^^xsd:date ;
+    rdfs:subClassOf nuva:VAL185 ;
+    skos:altLabel "PPSV-25F"@en ;
+    skos:notation "VAL453"^^xsd:string .
+
 nuvs:containsValence a owl:ObjectProperty ;
     rdfs:domain nuva:Vaccine ;
     rdfs:range nuva:Valence .
@@ -26202,12 +26254,6 @@ nuva:VAC0149 a owl:Class ;
     nuvs:containsValence nuva:VAL026 ;
     dcterms:created "2021-07-19"^^xsd:date ;
     dcterms:modified "2026-11-10"^^xsd:date ;
-    rdfs:comment "Meningokokken-B-Impfstoff (Vesikelprotein der äußeren Membran B:14:P1.7,16)"@de,
-        "Εμβόλιο κατά του μηνιγγιτιδόκοκκου Β (πρωτεΐνη κυστιδίου εξωτερικής μεμβράνης B:14:P1.7,16)"@el,
-        "Vaccin contre les méningocoques du sérogroupe B (à protéines de vésicules de membrane externe B:14:P1.7,16)"@fr,
-        "B meningokoka vakcīna (ārējās membrānas vezikulas proteīns B:14:P1.7,16)"@lv,
-        "Szczepionka meningokokowa B (białko pęcherzyka błony zewnętrznej B:14:P1.7,16)"@pl,
-        "Vacina meningocócica B (proteína da membrana exterior da vesícula B:14:P1.7,16)"@pt ;
     rdfs:subClassOf nuva:Vaccine ;
     skos:notation "0149"^^nuva:NUVACode,
         "07AH06"^^<http://ivci.org/NUVA/﻿ATC>,
@@ -26452,6 +26498,29 @@ nuva:VAC0829 a owl:Class ;
         "911002000100"^^<http://ivci.org/NUVA/﻿SCT_NUVA>,
         "VAC0829"^^xsd:string .
 
+nuva:VAC0852 a owl:Class ;
+    rdfs:label "mOPV2 Sabin monovalenter oraler Polioimpfstoff Typ 2, nicht spezifiziert"@de,
+        "mOPV2 Sabin μονοσθενές από του στόματος εμβόλιο πολιομυελίτιδας τύπου 2, απροσδιόριστο"@el,
+        "Poliomyelitis mOPV2 Sabin monovalent oral vaccine type 2, unspecified"@en,
+        "Vaccin Poliomyélite oral monovalent type 2 - mOPV2, sans précision"@fr,
+        "mOPV2 Sabin monovalentā perorālā poliomielīta vakcīna, 2. tips, neprecizēta"@lv,
+        "mOPV2 Sabin, monowalentna doustna szczepionka przeciw polio typu 2, nieokreślona"@pl,
+        "Vacina monovalente oral contra poliomielite mOPV2 Sabin tipo 2, não especificada"@pt ;
+    nuvs:containsValence nuva:VAL033 ;
+    dcterms:created "2022-03-03"^^xsd:date ;
+    dcterms:modified "2026-09-10"^^xsd:date ;
+    rdfs:comment "Polio-Impfstoff (abgeschwächter Lebendimpfstoff, monovalent) gegen Polioviren Typ 2, oral"@de,
+        "Εμβόλιο πολιομυελίτιδας (ζωντανό εξασθενημένο, μονοδύναμο) κατά των πολιοϊών τύπου 2, από του στόματος"@el,
+        "Polio vaccine (live attenuated, monovalent) against polioviruses type 2, oral"@en,
+        "Vaccin poliomyélitique (vivant atténué, monovalent) contre les poliovirus 2, par voie orale"@fr,
+        "Poliomielīta vakcīna (dzīvā novājināta, monovalenta) pret 2. tipa poliovīrusu, perorāla"@lv,
+        "Szczepionka przeciwko polio (żywa, atenuowana, monowalentna) przeciwko polio wirusom typu 2, doustna"@pl,
+        "Vacina contra a poliomielite (viva atenuada, monovalente) contra os poliovírus tipo 2, oral"@pt ;
+    rdfs:subClassOf nuva:Vaccine ;
+    skos:notation "0852"^^nuva:NUVACode,
+        "0201002000104"^^<http://ivci.org/NUVA/﻿SCT_NUVA>,
+        "VAC0852"^^xsd:string .
+
 nuva:VAC0853 a owl:Class ;
     rdfs:label "mOPV1 Sabin monovalenter oraler Polioimpfstoff Typ 1, nicht spezifiziert"@de,
         "mOPV1 Sabin μονοσθενές από του στόματος εμβόλιο πολιομυελίτιδας τύπου 1, απροσδιόριστο"@el,
@@ -26649,6 +26718,46 @@ nuva:VAC0919 a owl:Class ;
         "7"^^<http://ivci.org/NUVA/﻿CVX>,
         "1041002000101"^^<http://ivci.org/NUVA/﻿SCT_NUVA>,
         "VAC0919"^^xsd:string .
+
+nuva:VAC0997 a owl:Class ;
+    rdfs:label "13-valenter Konjugatimpfstoff gegen Pneumokokken, nicht näher bezeichnet"@de,
+        "Πνευμονιόκοκκο 13-δύναμο συζευγμένο εμβόλιο, απροσδιόριστο"@el,
+        "Pneumococcal 13-valent conjugate vaccine, unspecified"@en,
+        "Vaccin Pneumocoque conjugué 13-valent, sans précision"@fr,
+        "13-valentā konjugāta pneimokoku vakcīna, neprecizēta"@lv,
+        "13-walentna szczepionka skoniugowana przeciwko pneumokokom, nieokreślona"@pl,
+        "Vacina pneumocócica conjugada 13-valente, não especificada"@pt ;
+    nuvs:containsValence nuva:VAL186,
+        nuva:VAL187,
+        nuva:VAL188,
+        nuva:VAL189,
+        nuva:VAL190,
+        nuva:VAL191,
+        nuva:VAL192,
+        nuva:VAL194,
+        nuva:VAL198,
+        nuva:VAL200,
+        nuva:VAL201,
+        nuva:VAL202,
+        nuva:VAL204 ;
+    dcterms:created "2022-07-26"^^xsd:date ;
+    dcterms:modified "2024-04-15"^^xsd:date ;
+    rdfs:comment "13-valenter Pneumokokken-Konjugatimpfstoff, adsorbiert, Serotypen 1, 3, 4, 5, 6A, 6B, 7F, 9V, 14, 18C, 19A, 19F und 23F"@de,
+        "13-δύναμο συζευγμένο εμβόλιο πνευμονιόκοκκου, προσροφημένο, ορότυποι 1, 3, 4, 5, 6A, 6B, 7F, 9V, 14, 18C, 19A, 19F και 23F"@el,
+        "Pneumococcal polysaccharide conjugate vaccine, 13-valent, adsorbed, serotypes 1, 3, 4, 5, 6A, 6B, 7F, 9V, 14, 18C, 19A, 19F and 23F"@en,
+        "Vaccin pneumococcique polyosidique conjugué, 13-valent, adsorbé, sérotypes 1, 3, 4 , 5, 6A, 6B, 7F, 9V, 14, 18C, 19A, 19F et 23F"@fr,
+        "13-valenta pneimokoku konjugētā vakcīna, adsorbēta, 1., 3., 4., 5., 6.A, 6.A, 6.B, 7.F, 9.V, 14., 18.C, 19.A, 19.F un 23.F serotips"@lv,
+        "13-walentna pneumokokowa szczepionka skoniugowana, adsorbowana, serotypy 1, 3, 4, 5, 6A, 6B, 7F, 9V, 14, 18C, 19A, 19F i 23F"@pl,
+        "13-valente vacina conjugada pneumocócica, adsorvida, serótipos 1, 3, 4, 5, 6A, 6B, 7F, 9V, 14, 18C, 19A, 19F e 23F"@pt ;
+    rdfs:subClassOf nuva:Vaccine ;
+    skos:notation "0997"^^nuva:NUVACode,
+        "0670"^^<http://ivci.org/NUVA/﻿CPT>,
+        "48964007"^^<http://ivci.org/NUVA/﻿CVC>,
+        "33"^^<http://ivci.org/NUVA/﻿CVX>,
+        "M9G97"^^<http://ivci.org/NUVA/﻿ICD11>,
+        "1971002000106"^^<http://ivci.org/NUVA/﻿SCT_NUVA>,
+        "1451000087105"^^<http://ivci.org/NUVA/﻿SNOMED-CT>,
+        "VAC0997"^^xsd:string .
 
 nuva:VAC1037 a owl:Class ;
     rdfs:label "Impfstoff gegen Zeckenenzephalitis, Stamm Neudörfl, pädiatrische Dosis, nicht spezifiziert"@de,
@@ -27141,6 +27250,16 @@ nuva:VAC1541 a owl:Class ;
     skos:notation "1541"^^nuva:NUVACode,
         "VAC1541"^^xsd:string .
 
+nuva:VAC1562 a owl:Class ;
+    rdfs:label "Poliomyelitis nOPV2 Sabin monovalent oral vaccine type 2, unspecified"@en ;
+    nuvs:containsValence nuva:VAL452 ;
+    dcterms:created "2026-11-18"^^xsd:date ;
+    dcterms:modified "2026-12-07"^^xsd:date ;
+    rdfs:comment "Monovalent oral polio vaccine, type 2 – nOPV2, unspecified"@en ;
+    rdfs:subClassOf nuva:Vaccine ;
+    skos:notation "1562"^^nuva:NUVACode,
+        "VAC1562"^^xsd:string .
+
 nuva:VAL009 a owl:Class ;
     rdfs:label "Impfstoffe mit Sporozoiten-Oberflächenprotein"@de,
         "Εμβόλια πρωτεϊνών επιφανείας σποροζωιδίων"@el,
@@ -27434,19 +27553,19 @@ nuva:VAL183 a owl:Class ;
     skos:altLabel "MUMPS"@en ;
     skos:notation "VAL183"^^xsd:string .
 
-nuva:VAL210 a owl:Class ;
-    rdfs:label "Pneumokokken-Polysaccharid-Impfstoff, unkonjugiert, Serotyp 5"@de,
-        "Πνευμονιοκοκκικό πολυσακχαριδικό μη συζευγμένο εμβόλιο, ορότυπος 5"@el,
-        "Pneumococcal valence, polysaccharide unconjugated, serotype 5"@en,
-        "Valence pneumocoque, polyosidique non conjuguée, sérotype 5"@fr,
-        "Pneimokoku polisaharīdu nekonjugētā vakcīna, 5. serotips"@lv,
-        "Pneumokokowa polisacharydowa szczepionka nieskoniugowana, serotyp 5"@pl,
-        "Vacina não conjugada de polissacarídeo pneumocócico, serotipo 5"@pt ;
+nuva:VAL211 a owl:Class ;
+    rdfs:label "Pneumokokken-Polysaccharid-Impfstoff, unkonjugiert, Serotyp 6B"@de,
+        "Μη συζευγμένο εμβόλιο πολυσακχαρίτη του πνευμονιόκοκκου, ορότυπος 6Β"@el,
+        "Pneumococcal valence, polysaccharide unconjugated, serotype 6B"@en,
+        "Valence pneumocoque, polyosidique non conjuguée, sérotype 6B"@fr,
+        "Pneimokoku polisaharīdu nekonjugētā vakcīna, serotips 6B"@lv,
+        "Polisacharydowa szczepionka pneumokokowa nieskoniugowana, serotyp 6B"@pl,
+        "Vacina não conjugada de polissacarídeo pneumocócico, serotipo 6B"@pt ;
     dcterms:created "2022-03-28"^^xsd:date ;
     dcterms:modified "2025-04-29"^^xsd:date ;
     rdfs:subClassOf nuva:VAL185 ;
-    skos:altLabel "PPSV-05"@en ;
-    skos:notation "VAL210"^^xsd:string .
+    skos:altLabel "PPSV-06B"@en ;
+    skos:notation "VAL211"^^xsd:string .
 
 nuva:VAL221 a owl:Class ;
     rdfs:label "Pneumokokken-Polysaccharid-Impfstoff, unkonjugiert, Serotyp 15F"@de,
@@ -27824,15 +27943,6 @@ nuva:VAL414 a owl:Class ;
     rdfs:subClassOf nuva:Valence ;
     skos:altLabel "DIPH"@en ;
     skos:notation "VAL414"^^xsd:string .
-
-nuva:VAL418 a owl:Class ;
-    rdfs:label "Smallpox valence, unspecified"@en,
-        "Valence variole, non précisé"@fr ;
-    dcterms:created "2025-04-29"^^xsd:date ;
-    dcterms:modified "2026-09-24"^^xsd:date ;
-    rdfs:subClassOf nuva:Valence ;
-    skos:altLabel "POX"@en ;
-    skos:notation "VAL418"^^xsd:string .
 
 nuva:VAL419 a owl:Class ;
     rdfs:label "Botulism valence, unspecified"@en,
@@ -28748,20 +28858,6 @@ nuva:VAL199 a owl:Class ;
     skos:altLabel "PCV-15B"@en ;
     skos:notation "VAL199"^^xsd:string .
 
-nuva:VAL211 a owl:Class ;
-    rdfs:label "Pneumokokken-Polysaccharid-Impfstoff, unkonjugiert, Serotyp 6B"@de,
-        "Μη συζευγμένο εμβόλιο πολυσακχαρίτη του πνευμονιόκοκκου, ορότυπος 6Β"@el,
-        "Pneumococcal valence, polysaccharide unconjugated, serotype 6B"@en,
-        "Valence pneumocoque, polyosidique non conjuguée, sérotype 6B"@fr,
-        "Pneimokoku polisaharīdu nekonjugētā vakcīna, serotips 6B"@lv,
-        "Polisacharydowa szczepionka pneumokokowa nieskoniugowana, serotyp 6B"@pl,
-        "Vacina não conjugada de polissacarídeo pneumocócico, serotipo 6B"@pt ;
-    dcterms:created "2022-03-28"^^xsd:date ;
-    dcterms:modified "2025-04-29"^^xsd:date ;
-    rdfs:subClassOf nuva:VAL185 ;
-    skos:altLabel "PPSV-06B"@en ;
-    skos:notation "VAL211"^^xsd:string .
-
 nuva:VAL217 a owl:Class ;
     rdfs:label "Pneumokokken-Polysaccharid-Impfstoff, unkonjugiert, Serotyp 11A"@de,
         "Μη συζευγμένο εμβόλιο πολυσακχαρίτη του πνευμονιόκοκκου, ορότυπος 11Α"@el,
@@ -28775,20 +28871,6 @@ nuva:VAL217 a owl:Class ;
     rdfs:subClassOf nuva:VAL185 ;
     skos:altLabel "PPSV-11A"@en ;
     skos:notation "VAL217"^^xsd:string .
-
-nuva:VAL228 a owl:Class ;
-    rdfs:label "Pneumokokken-Polysaccharid-Impfstoff, unkonjugiert, Serotyp 23F"@de,
-        "Μη συζευγμένο εμβόλιο πολυσακχαρίτη πνευμονιόκοκκου, ορότυπος 23F"@el,
-        "Pneumococcal valence, polysaccharide unconjugated, serotype 23F"@en,
-        "Valence pneumocoque, polyosidique non conjuguée, sérotype 23F"@fr,
-        "Pneimokoku polisaharīdu nekonjugēta vakcīna, serotips 23F"@lv,
-        "Polisacharydowa szczepionka pneumokokowa nieskoniugowana, serotyp 23F"@pl,
-        "Vacina não conjugada de polissacarídeo pneumocócico, serotipo 23F"@pt ;
-    dcterms:created "2022-03-28"^^xsd:date ;
-    dcterms:modified "2025-04-29"^^xsd:date ;
-    rdfs:subClassOf nuva:VAL185 ;
-    skos:altLabel "PPSV-23F"@en ;
-    skos:notation "VAL228"^^xsd:string .
 
 nuva:VAL230 a owl:Class ;
     rdfs:label "Quadrivalente inaktivierte Influenza-Valenz, Spalt- oder Untereinheit, ohne Spezifikation"@de,
@@ -29046,6 +29128,15 @@ nuva:VAL406 a owl:Class ;
     skos:altLabel "COVID-mRNA-S-OMI-KP.2"@en ;
     skos:notation "VAL406"^^xsd:string .
 
+nuva:VAL418 a owl:Class ;
+    rdfs:label "Smallpox valence, unspecified"@en,
+        "Valence variole, non précisé"@fr ;
+    dcterms:created "2025-04-29"^^xsd:date ;
+    dcterms:modified "2026-09-24"^^xsd:date ;
+    rdfs:subClassOf nuva:Valence ;
+    skos:altLabel "POX"@en ;
+    skos:notation "VAL418"^^xsd:string .
+
 nuva:VAL448 a owl:Class ;
     rdfs:label "Leptospira valence, unspecified"@en,
         "Valence leptospirose, non précisé"@fr ;
@@ -29292,29 +29383,6 @@ nuva:VAC0817 a owl:Class ;
         "M89G3"^^<http://ivci.org/NUVA/﻿ICD11>,
         "751002000102"^^<http://ivci.org/NUVA/﻿SCT_NUVA>,
         "VAC0817"^^xsd:string .
-
-nuva:VAC0852 a owl:Class ;
-    rdfs:label "mOPV2 Sabin monovalenter oraler Polioimpfstoff Typ 2, nicht spezifiziert"@de,
-        "mOPV2 Sabin μονοσθενές από του στόματος εμβόλιο πολιομυελίτιδας τύπου 2, απροσδιόριστο"@el,
-        "Poliomyelitis mOPV2 Sabin monovalent oral vaccine type 2, unspecified"@en,
-        "Vaccin Poliomyélite oral monovalent type 2 - mOPV2, sans précision"@fr,
-        "mOPV2 Sabin monovalentā perorālā poliomielīta vakcīna, 2. tips, neprecizēta"@lv,
-        "mOPV2 Sabin, monowalentna doustna szczepionka przeciw polio typu 2, nieokreślona"@pl,
-        "Vacina monovalente oral contra poliomielite mOPV2 Sabin tipo 2, não especificada"@pt ;
-    nuvs:containsValence nuva:VAL033 ;
-    dcterms:created "2022-03-03"^^xsd:date ;
-    dcterms:modified "2026-09-10"^^xsd:date ;
-    rdfs:comment "Polio-Impfstoff (abgeschwächter Lebendimpfstoff, monovalent) gegen Polioviren Typ 2, oral"@de,
-        "Εμβόλιο πολιομυελίτιδας (ζωντανό εξασθενημένο, μονοδύναμο) κατά των πολιοϊών τύπου 2, από του στόματος"@el,
-        "Polio vaccine (live attenuated, monovalent) against polioviruses type 2, oral"@en,
-        "Vaccin poliomyélitique (vivant atténué, monovalent) contre les poliovirus 2, par voie orale"@fr,
-        "Poliomielīta vakcīna (dzīvā novājināta, monovalenta) pret 2. tipa poliovīrusu, perorāla"@lv,
-        "Szczepionka przeciwko polio (żywa, atenuowana, monowalentna) przeciwko polio wirusom typu 2, doustna"@pl,
-        "Vacina contra a poliomielite (viva atenuada, monovalente) contra os poliovírus tipo 2, oral"@pt ;
-    rdfs:subClassOf nuva:Vaccine ;
-    skos:notation "0852"^^nuva:NUVACode,
-        "0201002000104"^^<http://ivci.org/NUVA/﻿SCT_NUVA>,
-        "VAC0852"^^xsd:string .
 
 nuva:VAC0910 a owl:Class ;
     rdfs:label "Inaktivierter Hepatitis-A-Impfstoff, Erwachsenendosis, nicht spezifiziert"@de,
@@ -29563,20 +29631,6 @@ nuva:VAL037 a owl:Class ;
     skos:altLabel "MPV-A"@en ;
     skos:notation "VAL037"^^xsd:string .
 
-nuva:VAL042 a owl:Class ;
-    rdfs:label "Polio-Impfstoff, nicht spezifiziert"@de,
-        "Εμβόλιο πολιομυελίτιδας, απροσδιόριστο"@el,
-        "Polio valence, unspecified"@en,
-        "Valence poliomyélite, sans précision"@fr,
-        "Poliomielīta vakcīna, neprecizēta"@lv,
-        "Szczepionka przeciwko polio, nieokreślona"@pl,
-        "Vacina contra a poliomielite, não especificada"@pt ;
-    dcterms:created "2021-07-19"^^xsd:date ;
-    dcterms:modified "2026-09-12"^^xsd:date ;
-    rdfs:subClassOf nuva:Valence ;
-    skos:altLabel "POLIO"@en ;
-    skos:notation "VAL042"^^xsd:string .
-
 nuva:VAL043 a owl:Class ;
     rdfs:label "Anti-Covid-19-Impfstoff mit mRNA, die das Spitzenprotein von SARS-CoV-2 kodiert"@de,
         "Εμβόλιο SARS-CoV-2 spike protein mRNA 19"@el,
@@ -29731,34 +29785,6 @@ nuva:VAL182 a owl:Class ;
     skos:altLabel "MEAS"@en ;
     skos:notation "VAL182"^^xsd:string .
 
-nuva:VAL203 a owl:Class ;
-    rdfs:label "Pneumokokken-Polysaccharid-Konjugatimpfstoff, Serotyp 22F"@de,
-        "Πνευμονιοκοκκικό πολυσακχαριδικό συζευγμένο εμβόλιο, ορότυπος 22F"@el,
-        "Pneumococcal valence, polysaccharide conjugate, serotype 22F"@en,
-        "Valence pneumocoque, polyosidique conjuguée, sérotype 22F"@fr,
-        "Pneimokoku polisaharīdu konjugētā vakcīna, 22F serotips"@lv,
-        "Pneumokokowa polisacharydowa szczepionka skoniugowana, serotyp 22F"@pl,
-        "Vacina conjugada de polissacarídeos pneumocócicos, serotipo 22F"@pt ;
-    dcterms:created "2022-03-28"^^xsd:date ;
-    dcterms:modified "2025-04-29"^^xsd:date ;
-    rdfs:subClassOf nuva:VAL184 ;
-    skos:altLabel "PCV-22F"@en ;
-    skos:notation "VAL203"^^xsd:string .
-
-nuva:VAL205 a owl:Class ;
-    rdfs:label "Pneumokokken-Polysaccharid-Konjugatimpfstoff, Serotyp 33F"@de,
-        "Πνευμονιοκοκκικό πολυσακχαριδικό συζευγμένο εμβόλιο, ορότυπος 33F"@el,
-        "Pneumococcal valence, polysaccharide conjugate, serotype 33F"@en,
-        "Valence pneumocoque, polyosidique conjuguée, sérotype 33F"@fr,
-        "Pneimokoku polisaharīdu konjugētā vakcīna, serotips 33F"@lv,
-        "Pneumokokowa polisacharydowa szczepionka skoniugowana, serotyp 33F"@pl,
-        "Vacina conjugada de polissacarídeos pneumocócicos, serotipo 33F"@pt ;
-    dcterms:created "2022-03-28"^^xsd:date ;
-    dcterms:modified "2025-04-29"^^xsd:date ;
-    rdfs:subClassOf nuva:VAL184 ;
-    skos:altLabel "PCV-33F"@en ;
-    skos:notation "VAL205"^^xsd:string .
-
 nuva:VAL206 a owl:Class ;
     rdfs:label "Pneumokokken-Polysaccharid-Impfstoff, nicht konjugiert, Serotyp 1"@de,
         "Πνευμονιοκοκκικό πολυσακχαριδικό μη συζευγμένο εμβόλιο, ορότυπος 1"@el,
@@ -29912,6 +29938,20 @@ nuva:VAL225 a owl:Class ;
     rdfs:subClassOf nuva:VAL185 ;
     skos:altLabel "PPSV-19F"@en ;
     skos:notation "VAL225"^^xsd:string .
+
+nuva:VAL228 a owl:Class ;
+    rdfs:label "Pneumokokken-Polysaccharid-Impfstoff, unkonjugiert, Serotyp 23F"@de,
+        "Μη συζευγμένο εμβόλιο πολυσακχαρίτη πνευμονιόκοκκου, ορότυπος 23F"@el,
+        "Pneumococcal valence, polysaccharide unconjugated, serotype 23F"@en,
+        "Valence pneumocoque, polyosidique non conjuguée, sérotype 23F"@fr,
+        "Pneimokoku polisaharīdu nekonjugēta vakcīna, serotips 23F"@lv,
+        "Polisacharydowa szczepionka pneumokokowa nieskoniugowana, serotyp 23F"@pl,
+        "Vacina não conjugada de polissacarídeo pneumocócico, serotipo 23F"@pt ;
+    dcterms:created "2022-03-28"^^xsd:date ;
+    dcterms:modified "2025-04-29"^^xsd:date ;
+    rdfs:subClassOf nuva:VAL185 ;
+    skos:altLabel "PPSV-23F"@en ;
+    skos:notation "VAL228"^^xsd:string .
 
 nuva:VAL240 a owl:Class ;
     rdfs:label "Humaner Papillomavirus-VLP-Impfstoff, Typ 16"@de,
@@ -30376,6 +30416,20 @@ nuva:VAL034 a owl:Class ;
     skos:altLabel "d"@en ;
     skos:notation "VAL034"^^xsd:string .
 
+nuva:VAL042 a owl:Class ;
+    rdfs:label "Polio-Impfstoff, nicht spezifiziert"@de,
+        "Εμβόλιο πολιομυελίτιδας, απροσδιόριστο"@el,
+        "Polio valence, unspecified"@en,
+        "Valence poliomyélite, sans précision"@fr,
+        "Poliomielīta vakcīna, neprecizēta"@lv,
+        "Szczepionka przeciwko polio, nieokreślona"@pl,
+        "Vacina contra a poliomielite, não especificada"@pt ;
+    dcterms:created "2021-07-19"^^xsd:date ;
+    dcterms:modified "2026-09-12"^^xsd:date ;
+    rdfs:subClassOf nuva:Valence ;
+    skos:altLabel "POLIO"@en ;
+    skos:notation "VAL042"^^xsd:string .
+
 nuva:VAL068 a owl:Class ;
     rdfs:label "Hepatitis-B-Valenz, ohne Spezifikation"@de,
         "Βαλεντία της ηπατίτιδας Β, χωρίς διευκρίνιση"@el,
@@ -30455,20 +30509,6 @@ nuva:VAL164 a owl:Class ;
     skos:altLabel "COVID-non-live"@en ;
     skos:notation "VAL164"^^xsd:string .
 
-nuva:VAL187 a owl:Class ;
-    rdfs:label "Pneumokokken-Polysaccharid-Konjugatimpfstoff, Serotyp 3"@de,
-        "Πνευμονιοκοκκικό πολυσακχαριδικό συζευγμένο εμβόλιο, ορότυπος 3"@el,
-        "Pneumococcal valence, polysaccharide conjugate, serotype 3"@en,
-        "Valence pneumocoque, polyosidique conjuguée, sérotype 3"@fr,
-        "Pneimokoku polisaharīdu konjugētā vakcīna, 3. serotips"@lv,
-        "Pneumokokowa polisacharydowa szczepionka skoniugowana, serotyp 3"@pl,
-        "Vacina conjugada de polissacarídeos pneumocócicos, serotipo 3"@pt ;
-    dcterms:created "2022-03-28"^^xsd:date ;
-    dcterms:modified "2025-04-29"^^xsd:date ;
-    rdfs:subClassOf nuva:VAL184 ;
-    skos:altLabel "PCV-03"@en ;
-    skos:notation "VAL187"^^xsd:string .
-
 nuva:VAL190 a owl:Class ;
     rdfs:label "Pneumokokken-Polysaccharid-Konjugatimpfstoff, Serotyp 6A"@de,
         "Πνευμονιοκοκκικό πολυσακχαριδικό συζευγμένο εμβόλιο, ορότυπος 6Α"@el,
@@ -30482,6 +30522,34 @@ nuva:VAL190 a owl:Class ;
     rdfs:subClassOf nuva:VAL184 ;
     skos:altLabel "PCV-06A"@en ;
     skos:notation "VAL190"^^xsd:string .
+
+nuva:VAL203 a owl:Class ;
+    rdfs:label "Pneumokokken-Polysaccharid-Konjugatimpfstoff, Serotyp 22F"@de,
+        "Πνευμονιοκοκκικό πολυσακχαριδικό συζευγμένο εμβόλιο, ορότυπος 22F"@el,
+        "Pneumococcal valence, polysaccharide conjugate, serotype 22F"@en,
+        "Valence pneumocoque, polyosidique conjuguée, sérotype 22F"@fr,
+        "Pneimokoku polisaharīdu konjugētā vakcīna, 22F serotips"@lv,
+        "Pneumokokowa polisacharydowa szczepionka skoniugowana, serotyp 22F"@pl,
+        "Vacina conjugada de polissacarídeos pneumocócicos, serotipo 22F"@pt ;
+    dcterms:created "2022-03-28"^^xsd:date ;
+    dcterms:modified "2025-04-29"^^xsd:date ;
+    rdfs:subClassOf nuva:VAL184 ;
+    skos:altLabel "PCV-22F"@en ;
+    skos:notation "VAL203"^^xsd:string .
+
+nuva:VAL205 a owl:Class ;
+    rdfs:label "Pneumokokken-Polysaccharid-Konjugatimpfstoff, Serotyp 33F"@de,
+        "Πνευμονιοκοκκικό πολυσακχαριδικό συζευγμένο εμβόλιο, ορότυπος 33F"@el,
+        "Pneumococcal valence, polysaccharide conjugate, serotype 33F"@en,
+        "Valence pneumocoque, polyosidique conjuguée, sérotype 33F"@fr,
+        "Pneimokoku polisaharīdu konjugētā vakcīna, serotips 33F"@lv,
+        "Pneumokokowa polisacharydowa szczepionka skoniugowana, serotyp 33F"@pl,
+        "Vacina conjugada de polissacarídeos pneumocócicos, serotipo 33F"@pt ;
+    dcterms:created "2022-03-28"^^xsd:date ;
+    dcterms:modified "2025-04-29"^^xsd:date ;
+    rdfs:subClassOf nuva:VAL184 ;
+    skos:altLabel "PCV-33F"@en ;
+    skos:notation "VAL205"^^xsd:string .
 
 nuva:VAL257 a owl:Class ;
     rdfs:label "Inaktivierter Vollvirus-Tollwutimpfstoff, auf Zellkulturbasis, nicht spezifiziert"@de,
@@ -30742,75 +30810,19 @@ nuva:VAL136 a owl:Class ;
     skos:altLabel "MCV-W"@en ;
     skos:notation "VAL136"^^xsd:string .
 
-nuva:VAL186 a owl:Class ;
-    rdfs:label "Pneumokokken-Polysaccharid-Konjugatimpfstoff, Serotyp 1"@de,
-        "Πνευμονιοκοκκικό πολυσακχαριδικό συζευγμένο εμβόλιο, ορότυπος 1"@el,
-        "Pneumococcal valence, polysaccharide conjugate, serotype 1"@en,
-        "Valence pneumocoque, polyosidique conjuguée, sérotype 1"@fr,
-        "Pneimokoku polisaharīdu konjugētā vakcīna, 1. serotips"@lv,
-        "Pneumokokowa polisacharydowa szczepionka skoniugowana, serotyp 1"@pl,
-        "Vacina conjugada de polissacarídeos pneumocócicos, serotipo 1"@pt ;
+nuva:VAL187 a owl:Class ;
+    rdfs:label "Pneumokokken-Polysaccharid-Konjugatimpfstoff, Serotyp 3"@de,
+        "Πνευμονιοκοκκικό πολυσακχαριδικό συζευγμένο εμβόλιο, ορότυπος 3"@el,
+        "Pneumococcal valence, polysaccharide conjugate, serotype 3"@en,
+        "Valence pneumocoque, polyosidique conjuguée, sérotype 3"@fr,
+        "Pneimokoku polisaharīdu konjugētā vakcīna, 3. serotips"@lv,
+        "Pneumokokowa polisacharydowa szczepionka skoniugowana, serotyp 3"@pl,
+        "Vacina conjugada de polissacarídeos pneumocócicos, serotipo 3"@pt ;
     dcterms:created "2022-03-28"^^xsd:date ;
     dcterms:modified "2025-04-29"^^xsd:date ;
     rdfs:subClassOf nuva:VAL184 ;
-    skos:altLabel "PCV-01"@en ;
-    skos:notation "VAL186"^^xsd:string .
-
-nuva:VAL188 a owl:Class ;
-    rdfs:label "Pneumokokken-Polysaccharid-Konjugatimpfstoff, Serotyp 4"@de,
-        "Πνευμονιοκοκκικό πολυσακχαριδικό συζευγμένο εμβόλιο, ορότυπος 4"@el,
-        "Pneumococcal valence, polysaccharide conjugate, serotype 4"@en,
-        "Valence pneumocoque, polyosidique conjuguée, sérotype 4"@fr,
-        "Pneimokoku polisaharīdu konjugētā vakcīna, 4. serotips"@lv,
-        "Pneumokokowa polisacharydowa szczepionka skoniugowana, serotyp 4"@pl,
-        "Vacina conjugada de polissacarídeos pneumocócicos, serotipo 4"@pt ;
-    dcterms:created "2022-03-28"^^xsd:date ;
-    dcterms:modified "2025-04-29"^^xsd:date ;
-    rdfs:subClassOf nuva:VAL184 ;
-    skos:altLabel "PCV-04"@en ;
-    skos:notation "VAL188"^^xsd:string .
-
-nuva:VAL189 a owl:Class ;
-    rdfs:label "Pneumokokken-Polysaccharid-Konjugatimpfstoff, Serotyp 5"@de,
-        "Πνευμονιοκοκκικό πολυσακχαριδικό συζευγμένο εμβόλιο, ορότυπος 5"@el,
-        "Pneumococcal valence, polysaccharide conjugate, serotype 5"@en,
-        "Valence pneumocoque, polyosidique conjuguée, sérotype 5"@fr,
-        "Pneimokoku polisaharīdu konjugētā vakcīna, 5. serotips"@lv,
-        "Pneumokokowa polisacharydowa szczepionka skoniugowana, serotyp 5"@pl,
-        "Vacina conjugada de polissacarídeos pneumocócicos, serotipo 5"@pt ;
-    dcterms:created "2022-03-28"^^xsd:date ;
-    dcterms:modified "2025-04-29"^^xsd:date ;
-    rdfs:subClassOf nuva:VAL184 ;
-    skos:altLabel "PCV-05"@en ;
-    skos:notation "VAL189"^^xsd:string .
-
-nuva:VAL200 a owl:Class ;
-    rdfs:label "Pneumokokken-Polysaccharid-Konjugatimpfstoff, Serotyp 18C"@de,
-        "Πνευμονιοκοκκικό πολυσακχαριδικό συζευγμένο εμβόλιο, ορότυπος 18C"@el,
-        "Pneumococcal valence, polysaccharide conjugate, serotype 18C"@en,
-        "Valence pneumocoque, polyosidique conjuguée, sérotype 18C"@fr,
-        "Pneimokoku polisaharīdu konjugētā vakcīna, 18C serotips"@lv,
-        "Szczepionka pneumokokowa polisacharydowa skoniugowana, serotyp 18C"@pl,
-        "Vacina conjugada de polissacarídeos pneumocócicos, serotipo 18C"@pt ;
-    dcterms:created "2022-03-28"^^xsd:date ;
-    dcterms:modified "2025-04-29"^^xsd:date ;
-    rdfs:subClassOf nuva:VAL184 ;
-    skos:altLabel "PCV-18C"@en ;
-    skos:notation "VAL200"^^xsd:string .
-
-nuva:VAL201 a owl:Class ;
-    rdfs:label "Pneumokokken-Polysaccharid-Konjugatimpfstoff, Serotyp 19A"@de,
-        "Πνευμονιοκοκκικό πολυσακχαριδικό συζευγμένο εμβόλιο, ορότυπος 19Α"@el,
-        "Pneumococcal valence, polysaccharide conjugate, serotype 19A"@en,
-        "Valence pneumocoque, polyosidique conjuguée, sérotype 19A"@fr,
-        "Pneimokoku polisaharīdu konjugētā vakcīna, 19A serotips"@lv,
-        "Pneumokokowa polisacharydowa szczepionka skoniugowana, serotyp 19A"@pl,
-        "Vacina conjugada de polissacarídeos pneumocócicos, serotipo 19A"@pt ;
-    dcterms:created "2022-03-28"^^xsd:date ;
-    dcterms:modified "2025-04-29"^^xsd:date ;
-    rdfs:subClassOf nuva:VAL184 ;
-    skos:altLabel "PCV-19A"@en ;
-    skos:notation "VAL201"^^xsd:string .
+    skos:altLabel "PCV-03"@en ;
+    skos:notation "VAL187"^^xsd:string .
 
 nuva:VAL266 a owl:Class ;
     rdfs:label "Meningokokken-Impfstoff C, Polyosid konjugiert mit Tetanustoxoid"@de,
@@ -30964,89 +30976,75 @@ nuva:VAL150 a owl:Class ;
     skos:altLabel "Den"@en ;
     skos:notation "VAL150"^^xsd:string .
 
-nuva:VAL191 a owl:Class ;
-    rdfs:label "Pneumokokken-Polysaccharid-Konjugatimpfstoff, Serotyp 6B"@de,
-        "Πνευμονιοκοκκικό πολυσακχαριδικό συζευγμένο εμβόλιο, ορότυπος 6B"@el,
-        "Pneumococcal valence, polysaccharide conjugate, serotype 6B"@en,
-        "Valence pneumocoque, polyosidique conjuguée, sérotype 6B"@fr,
-        "Pneimokoku polisaharīdu konjugētā vakcīna, 6B serotips"@lv,
-        "Pneumokokowa polisacharydowa szczepionka skoniugowana, serotyp 6B"@pl,
-        "Vacina conjugada de polissacarídeos pneumocócicos, serotipo 6B"@pt ;
+nuva:VAL186 a owl:Class ;
+    rdfs:label "Pneumokokken-Polysaccharid-Konjugatimpfstoff, Serotyp 1"@de,
+        "Πνευμονιοκοκκικό πολυσακχαριδικό συζευγμένο εμβόλιο, ορότυπος 1"@el,
+        "Pneumococcal valence, polysaccharide conjugate, serotype 1"@en,
+        "Valence pneumocoque, polyosidique conjuguée, sérotype 1"@fr,
+        "Pneimokoku polisaharīdu konjugētā vakcīna, 1. serotips"@lv,
+        "Pneumokokowa polisacharydowa szczepionka skoniugowana, serotyp 1"@pl,
+        "Vacina conjugada de polissacarídeos pneumocócicos, serotipo 1"@pt ;
     dcterms:created "2022-03-28"^^xsd:date ;
     dcterms:modified "2025-04-29"^^xsd:date ;
     rdfs:subClassOf nuva:VAL184 ;
-    skos:altLabel "PCV-06B"@en ;
-    skos:notation "VAL191"^^xsd:string .
+    skos:altLabel "PCV-01"@en ;
+    skos:notation "VAL186"^^xsd:string .
 
-nuva:VAL192 a owl:Class ;
-    rdfs:label "Pneumokokken-Polysaccharid-Konjugatimpfstoff, Serotyp 7F"@de,
-        "Πνευμονιοκοκκικό πολυσακχαριδικό συζευγμένο εμβόλιο, ορότυπος 7F"@el,
-        "Pneumococcal valence, polysaccharide conjugate, serotype 7F"@en,
-        "Valence pneumocoque, polyosidique conjuguée, sérotype 7F"@fr,
-        "Pneimokoku polisaharīdu konjugētā vakcīna, 7F serotips"@lv,
-        "Pneumokokowa polisacharydowa szczepionka skoniugowana, serotyp 7F"@pl,
-        "Vacina conjugada de polissacarídeos pneumocócicos, serotipo 7F"@pt ;
+nuva:VAL188 a owl:Class ;
+    rdfs:label "Pneumokokken-Polysaccharid-Konjugatimpfstoff, Serotyp 4"@de,
+        "Πνευμονιοκοκκικό πολυσακχαριδικό συζευγμένο εμβόλιο, ορότυπος 4"@el,
+        "Pneumococcal valence, polysaccharide conjugate, serotype 4"@en,
+        "Valence pneumocoque, polyosidique conjuguée, sérotype 4"@fr,
+        "Pneimokoku polisaharīdu konjugētā vakcīna, 4. serotips"@lv,
+        "Pneumokokowa polisacharydowa szczepionka skoniugowana, serotyp 4"@pl,
+        "Vacina conjugada de polissacarídeos pneumocócicos, serotipo 4"@pt ;
     dcterms:created "2022-03-28"^^xsd:date ;
     dcterms:modified "2025-04-29"^^xsd:date ;
     rdfs:subClassOf nuva:VAL184 ;
-    skos:altLabel "PCV-07F"@en ;
-    skos:notation "VAL192"^^xsd:string .
+    skos:altLabel "PCV-04"@en ;
+    skos:notation "VAL188"^^xsd:string .
 
-nuva:VAL194 a owl:Class ;
-    rdfs:label "Pneumokokken-Polysaccharid-Konjugatimpfstoff, Serotyp 9V"@de,
-        "Πνευμονιοκοκκικό πολυσακχαριδικό συζευγμένο εμβόλιο, ορότυπος 9V"@el,
-        "Pneumococcal valence, polysaccharide conjugate, serotype 9V"@en,
-        "Valence pneumocoque, polyosidique conjuguée, sérotype 9V"@fr,
-        "Pneimokoku polisaharīdu konjugētā vakcīna, 9V serotips"@lv,
-        "Pneumokokowa polisacharydowa szczepionka skoniugowana, serotyp 9V"@pl,
-        "Vacina conjugada de polissacarídeos pneumocócicos, serotipo 9V"@pt ;
+nuva:VAL189 a owl:Class ;
+    rdfs:label "Pneumokokken-Polysaccharid-Konjugatimpfstoff, Serotyp 5"@de,
+        "Πνευμονιοκοκκικό πολυσακχαριδικό συζευγμένο εμβόλιο, ορότυπος 5"@el,
+        "Pneumococcal valence, polysaccharide conjugate, serotype 5"@en,
+        "Valence pneumocoque, polyosidique conjuguée, sérotype 5"@fr,
+        "Pneimokoku polisaharīdu konjugētā vakcīna, 5. serotips"@lv,
+        "Pneumokokowa polisacharydowa szczepionka skoniugowana, serotyp 5"@pl,
+        "Vacina conjugada de polissacarídeos pneumocócicos, serotipo 5"@pt ;
     dcterms:created "2022-03-28"^^xsd:date ;
     dcterms:modified "2025-04-29"^^xsd:date ;
     rdfs:subClassOf nuva:VAL184 ;
-    skos:altLabel "PCV-09V"@en ;
-    skos:notation "VAL194"^^xsd:string .
+    skos:altLabel "PCV-05"@en ;
+    skos:notation "VAL189"^^xsd:string .
 
-nuva:VAL198 a owl:Class ;
-    rdfs:label "Pneumokokken-Polysaccharid-Konjugatimpfstoff, Serotyp 14"@de,
-        "Πνευμονιοκοκκικό πολυσακχαριδικό συζευγμένο εμβόλιο, ορότυπος 14"@el,
-        "Pneumococcal valence, polysaccharide conjugate, serotype 14"@en,
-        "Valence pneumocoque, polyosidique conjuguée, sérotype 14"@fr,
-        "Pneimokoku polisaharīdu konjugētā vakcīna, 14. serotips"@lv,
-        "Pneumokokowa polisacharydowa szczepionka skoniugowana, serotyp 14"@pl,
-        "Vacina conjugada de polissacarídeos pneumocócicos, serotipo 14"@pt ;
+nuva:VAL200 a owl:Class ;
+    rdfs:label "Pneumokokken-Polysaccharid-Konjugatimpfstoff, Serotyp 18C"@de,
+        "Πνευμονιοκοκκικό πολυσακχαριδικό συζευγμένο εμβόλιο, ορότυπος 18C"@el,
+        "Pneumococcal valence, polysaccharide conjugate, serotype 18C"@en,
+        "Valence pneumocoque, polyosidique conjuguée, sérotype 18C"@fr,
+        "Pneimokoku polisaharīdu konjugētā vakcīna, 18C serotips"@lv,
+        "Szczepionka pneumokokowa polisacharydowa skoniugowana, serotyp 18C"@pl,
+        "Vacina conjugada de polissacarídeos pneumocócicos, serotipo 18C"@pt ;
     dcterms:created "2022-03-28"^^xsd:date ;
     dcterms:modified "2025-04-29"^^xsd:date ;
     rdfs:subClassOf nuva:VAL184 ;
-    skos:altLabel "PCV-14"@en ;
-    skos:notation "VAL198"^^xsd:string .
+    skos:altLabel "PCV-18C"@en ;
+    skos:notation "VAL200"^^xsd:string .
 
-nuva:VAL202 a owl:Class ;
-    rdfs:label "Pneumokokken-Polysaccharid-Konjugatimpfstoff, Serotyp 19F"@de,
-        "Πολυσακχαριδικό συζευγμένο εμβόλιο πνευμονιόκοκκου, ορότυπος 19F"@el,
-        "Pneumococcal valence, polysaccharide conjugate, serotype 19F"@en,
-        "Valence pneumocoque, polyosidique conjuguée, sérotype 19F"@fr,
-        "Pneimokoku polisaharīdu konjugētā vakcīna, 19F serotips"@lv,
-        "Pneumokokowa polisacharydowa szczepionka skoniugowana, serotyp 19F"@pl,
-        "Vacina conjugada de polissacarídeos pneumocócicos, serotipo 19F"@pt ;
+nuva:VAL201 a owl:Class ;
+    rdfs:label "Pneumokokken-Polysaccharid-Konjugatimpfstoff, Serotyp 19A"@de,
+        "Πνευμονιοκοκκικό πολυσακχαριδικό συζευγμένο εμβόλιο, ορότυπος 19Α"@el,
+        "Pneumococcal valence, polysaccharide conjugate, serotype 19A"@en,
+        "Valence pneumocoque, polyosidique conjuguée, sérotype 19A"@fr,
+        "Pneimokoku polisaharīdu konjugētā vakcīna, 19A serotips"@lv,
+        "Pneumokokowa polisacharydowa szczepionka skoniugowana, serotyp 19A"@pl,
+        "Vacina conjugada de polissacarídeos pneumocócicos, serotipo 19A"@pt ;
     dcterms:created "2022-03-28"^^xsd:date ;
     dcterms:modified "2025-04-29"^^xsd:date ;
     rdfs:subClassOf nuva:VAL184 ;
-    skos:altLabel "PCV-19F"@en ;
-    skos:notation "VAL202"^^xsd:string .
-
-nuva:VAL204 a owl:Class ;
-    rdfs:label "Pneumokokken-Polysaccharid-Konjugatimpfstoff, Serotyp 23F"@de,
-        "Πνευμονιοκοκκικό πολυσακχαριδικό συζευγμένο εμβόλιο, ορότυπος 23F"@el,
-        "Pneumococcal valence, polysaccharide conjugate, serotype 23F"@en,
-        "Valence pneumocoque, polyosidique conjuguée, sérotype 23F"@fr,
-        "Pneimokoku polisaharīdu konjugētā vakcīna, serotips 23F"@lv,
-        "Pneumokokowa polisacharydowa szczepionka skoniugowana, serotyp 23F"@pl,
-        "Vacina conjugada de polissacarídeos pneumocócicos, serotipo 23F"@pt ;
-    dcterms:created "2022-03-28"^^xsd:date ;
-    dcterms:modified "2025-04-29"^^xsd:date ;
-    rdfs:subClassOf nuva:VAL184 ;
-    skos:altLabel "PCV-23F"@en ;
-    skos:notation "VAL204"^^xsd:string .
+    skos:altLabel "PCV-19A"@en ;
+    skos:notation "VAL201"^^xsd:string .
 
 nuva:VAC0088 a owl:Class ;
     rdfs:label "DTIPV vaccine, unspecified"@de,
@@ -31160,6 +31158,90 @@ nuva:VAL079 a owl:Class ;
     rdfs:subClassOf nuva:Valence ;
     skos:altLabel "Rub-LA"@en ;
     skos:notation "VAL079"^^xsd:string .
+
+nuva:VAL191 a owl:Class ;
+    rdfs:label "Pneumokokken-Polysaccharid-Konjugatimpfstoff, Serotyp 6B"@de,
+        "Πνευμονιοκοκκικό πολυσακχαριδικό συζευγμένο εμβόλιο, ορότυπος 6B"@el,
+        "Pneumococcal valence, polysaccharide conjugate, serotype 6B"@en,
+        "Valence pneumocoque, polyosidique conjuguée, sérotype 6B"@fr,
+        "Pneimokoku polisaharīdu konjugētā vakcīna, 6B serotips"@lv,
+        "Pneumokokowa polisacharydowa szczepionka skoniugowana, serotyp 6B"@pl,
+        "Vacina conjugada de polissacarídeos pneumocócicos, serotipo 6B"@pt ;
+    dcterms:created "2022-03-28"^^xsd:date ;
+    dcterms:modified "2025-04-29"^^xsd:date ;
+    rdfs:subClassOf nuva:VAL184 ;
+    skos:altLabel "PCV-06B"@en ;
+    skos:notation "VAL191"^^xsd:string .
+
+nuva:VAL192 a owl:Class ;
+    rdfs:label "Pneumokokken-Polysaccharid-Konjugatimpfstoff, Serotyp 7F"@de,
+        "Πνευμονιοκοκκικό πολυσακχαριδικό συζευγμένο εμβόλιο, ορότυπος 7F"@el,
+        "Pneumococcal valence, polysaccharide conjugate, serotype 7F"@en,
+        "Valence pneumocoque, polyosidique conjuguée, sérotype 7F"@fr,
+        "Pneimokoku polisaharīdu konjugētā vakcīna, 7F serotips"@lv,
+        "Pneumokokowa polisacharydowa szczepionka skoniugowana, serotyp 7F"@pl,
+        "Vacina conjugada de polissacarídeos pneumocócicos, serotipo 7F"@pt ;
+    dcterms:created "2022-03-28"^^xsd:date ;
+    dcterms:modified "2025-04-29"^^xsd:date ;
+    rdfs:subClassOf nuva:VAL184 ;
+    skos:altLabel "PCV-07F"@en ;
+    skos:notation "VAL192"^^xsd:string .
+
+nuva:VAL194 a owl:Class ;
+    rdfs:label "Pneumokokken-Polysaccharid-Konjugatimpfstoff, Serotyp 9V"@de,
+        "Πνευμονιοκοκκικό πολυσακχαριδικό συζευγμένο εμβόλιο, ορότυπος 9V"@el,
+        "Pneumococcal valence, polysaccharide conjugate, serotype 9V"@en,
+        "Valence pneumocoque, polyosidique conjuguée, sérotype 9V"@fr,
+        "Pneimokoku polisaharīdu konjugētā vakcīna, 9V serotips"@lv,
+        "Pneumokokowa polisacharydowa szczepionka skoniugowana, serotyp 9V"@pl,
+        "Vacina conjugada de polissacarídeos pneumocócicos, serotipo 9V"@pt ;
+    dcterms:created "2022-03-28"^^xsd:date ;
+    dcterms:modified "2025-04-29"^^xsd:date ;
+    rdfs:subClassOf nuva:VAL184 ;
+    skos:altLabel "PCV-09V"@en ;
+    skos:notation "VAL194"^^xsd:string .
+
+nuva:VAL198 a owl:Class ;
+    rdfs:label "Pneumokokken-Polysaccharid-Konjugatimpfstoff, Serotyp 14"@de,
+        "Πνευμονιοκοκκικό πολυσακχαριδικό συζευγμένο εμβόλιο, ορότυπος 14"@el,
+        "Pneumococcal valence, polysaccharide conjugate, serotype 14"@en,
+        "Valence pneumocoque, polyosidique conjuguée, sérotype 14"@fr,
+        "Pneimokoku polisaharīdu konjugētā vakcīna, 14. serotips"@lv,
+        "Pneumokokowa polisacharydowa szczepionka skoniugowana, serotyp 14"@pl,
+        "Vacina conjugada de polissacarídeos pneumocócicos, serotipo 14"@pt ;
+    dcterms:created "2022-03-28"^^xsd:date ;
+    dcterms:modified "2025-04-29"^^xsd:date ;
+    rdfs:subClassOf nuva:VAL184 ;
+    skos:altLabel "PCV-14"@en ;
+    skos:notation "VAL198"^^xsd:string .
+
+nuva:VAL202 a owl:Class ;
+    rdfs:label "Pneumokokken-Polysaccharid-Konjugatimpfstoff, Serotyp 19F"@de,
+        "Πολυσακχαριδικό συζευγμένο εμβόλιο πνευμονιόκοκκου, ορότυπος 19F"@el,
+        "Pneumococcal valence, polysaccharide conjugate, serotype 19F"@en,
+        "Valence pneumocoque, polyosidique conjuguée, sérotype 19F"@fr,
+        "Pneimokoku polisaharīdu konjugētā vakcīna, 19F serotips"@lv,
+        "Pneumokokowa polisacharydowa szczepionka skoniugowana, serotyp 19F"@pl,
+        "Vacina conjugada de polissacarídeos pneumocócicos, serotipo 19F"@pt ;
+    dcterms:created "2022-03-28"^^xsd:date ;
+    dcterms:modified "2025-04-29"^^xsd:date ;
+    rdfs:subClassOf nuva:VAL184 ;
+    skos:altLabel "PCV-19F"@en ;
+    skos:notation "VAL202"^^xsd:string .
+
+nuva:VAL204 a owl:Class ;
+    rdfs:label "Pneumokokken-Polysaccharid-Konjugatimpfstoff, Serotyp 23F"@de,
+        "Πνευμονιοκοκκικό πολυσακχαριδικό συζευγμένο εμβόλιο, ορότυπος 23F"@el,
+        "Pneumococcal valence, polysaccharide conjugate, serotype 23F"@en,
+        "Valence pneumocoque, polyosidique conjuguée, sérotype 23F"@fr,
+        "Pneimokoku polisaharīdu konjugētā vakcīna, serotips 23F"@lv,
+        "Pneumokokowa polisacharydowa szczepionka skoniugowana, serotyp 23F"@pl,
+        "Vacina conjugada de polissacarídeos pneumocócicos, serotipo 23F"@pt ;
+    dcterms:created "2022-03-28"^^xsd:date ;
+    dcterms:modified "2025-04-29"^^xsd:date ;
+    rdfs:subClassOf nuva:VAL184 ;
+    skos:altLabel "PCV-23F"@en ;
+    skos:notation "VAL204"^^xsd:string .
 
 nuva:VAC0345 a owl:Class ;
     rdfs:label "Hib PRP-T conjugated vaccine, unspecified"@de,
@@ -32060,20 +32142,6 @@ nuva:VAC0130 a owl:Class ;
         "71831003"^^<http://ivci.org/NUVA/﻿SNOMED-CT>,
         "VAC0130"^^xsd:string .
 
-nuva:VAL185 a owl:Class ;
-    rdfs:label "Pneumokokken-Polysaccharid-Impfstoff, nicht konjugiert, nicht spezifiziert"@de,
-        "Πολυσακχαριδικό εμβόλιο πνευμονιόκοκκου μη συζευγμένο, μη προσδιορισμένο"@el,
-        "Pneumococcal valence, polysaccharide unconjugated, unspecified"@en,
-        "Valence pneumocoque, polyosidique non conjuguée, sans précision"@fr,
-        "Pneimokoku polisaharīdu nekonjugēta vakcīna, neprecizēta"@lv,
-        "Szczepionka pneumokokowa polisacharydowa nieskoniugowana, nieokreślona"@pl,
-        "Vacina não conjugada de polissacarídeo pneumocócico, não especificada"@pt ;
-    dcterms:created "2022-03-27"^^xsd:date ;
-    dcterms:modified "2025-04-29"^^xsd:date ;
-    rdfs:subClassOf nuva:VAL105 ;
-    skos:altLabel "PPSV"@en ;
-    skos:notation "VAL185"^^xsd:string .
-
 nuva:VAC0137 a owl:Class ;
     rdfs:label "DT vaccine, unspecified"@de,
         "DT vaccine, unspecified"@el,
@@ -32101,6 +32169,20 @@ nuva:VAC0137 a owl:Class ;
         "361002000109"^^<http://ivci.org/NUVA/﻿SCT_NUVA>,
         "11-01"^^<http://ivci.org/NUVA/﻿SWISSMEDIC>,
         "VAC0137"^^xsd:string .
+
+nuva:VAL185 a owl:Class ;
+    rdfs:label "Pneumokokken-Polysaccharid-Impfstoff, nicht konjugiert, nicht spezifiziert"@de,
+        "Πολυσακχαριδικό εμβόλιο πνευμονιόκοκκου μη συζευγμένο, μη προσδιορισμένο"@el,
+        "Pneumococcal valence, polysaccharide unconjugated, unspecified"@en,
+        "Valence pneumocoque, polyosidique non conjuguée, sans précision"@fr,
+        "Pneimokoku polisaharīdu nekonjugēta vakcīna, neprecizēta"@lv,
+        "Szczepionka pneumokokowa polisacharydowa nieskoniugowana, nieokreślona"@pl,
+        "Vacina não conjugada de polissacarídeo pneumocócico, não especificada"@pt ;
+    dcterms:created "2022-03-27"^^xsd:date ;
+    dcterms:modified "2025-04-29"^^xsd:date ;
+    rdfs:subClassOf nuva:VAL105 ;
+    skos:altLabel "PPSV"@en ;
+    skos:notation "VAL185"^^xsd:string .
 
 nuva:VAL184 a owl:Class ;
     rdfs:label "Pneumokokken-Polysaccharid-Konjugatimpfstoff, monovalent"@de,

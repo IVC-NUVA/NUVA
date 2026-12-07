@@ -138,7 +138,7 @@ VAC0145,"Vaccin Encéphalite à tiques, sans précision","Vaccin entier inactiv�
 VAC0146,"Vaccin Encéphalite Japonaise vivant atténué 14-14-2, sans précision","Vaccin vivant atténué contre l'encéphalite japonaise, souche 14-14-2",abstract,,JE-LA-14-14-2
 VAC0147,"Vaccin Grippe A(H1N1)2009, sans précision","Vaccin contre la grippe pandémique à virus influenza A(H1N1)pdm09 inactivé, obtenu par culture d’œufs",abstract,,INF-Epdm09
 VAC0148,"Vaccin Leptospirose, sans précision",Vaccin entier inactivé contre la leptospirose,abstract,,Lepto-wI
-VAC0149,"Vaccin Méningocoque B:14:P1.7,16, sans précision","Vaccin contre les méningocoques du sérogroupe B (à protéines de vésicules de membrane externe B:14:P1.7,16)",abstract,,MenB-OMP
+VAC0149,"Vaccin Méningocoque B:14:P1.7,16, sans précision",Meningococcal vaccine with outer membrane vesicle proteins,abstract,,MenB-OMP
 VAC0150,"Vaccin Méningocoque C conjugué, sans précision",Vaccin polyosidique conjugué contre les méningocoques du sérogroupe C,abstract,,MCV-C
 VAC0151,"Vaccin Méningocoques A + C, sans précision",Vaccin polyosidique non conjugué contre les méningocoques des sérogroupes A et C,abstract,,MPV-A MPV-C
 VAC0152,"Vaccin Méningocoques ACWY non conjugué, sans précision","Vaccin polyosidique non conjugué contre les méningocoques des sérogroupes A, C, W et Y",abstract,,MPV-A MPV-C MPV-W MPV-Y
@@ -533,7 +533,7 @@ VAC0576,FLUVIRAL,Vaccin contre la grippe saisonnière inactivé trivalent,real,V
 VAC0577,TRIPACEL HYBRID,"Vaccin pédiatrique diphtérique (anatoxine, dose standard), tétanique (anatoxine) et coquelucheux (acellulaire multicomposé, dose standard)",real,VAC0602,
 VAC0578,INFANRIX-HIB,"Vaccin pédiatrique diphtérique (anatoxine, dose standard), tétanique (anatoxine), coquelucheux (acellulaire multicomposé, dose standard) et anti-Haemophilus influenzae type b (conjugué à l'anatoxine tétanique)",real,VAC1164,
 VAC0579,CLAIRYG 50 mg/mL,"Immunoglobuline contre la rougeole, origine humaine",real,VAC0862,
-VAC0580,CLAIRYG,"Immunoglobuline contre la rougeole, origine humaine",real,VAC0862,
+VAC0580,CLAIRYG 100 mg/mL,"Immunoglobuline contre la rougeole, origine humaine",real,VAC0862,
 VAC0582,TRUMENBA,"Vaccin contre les méningocoques du sérogroupe B (recombinant, adsorbé)",real,VAC1152,
 VAC0585,"Vaccin dTcaP - Diphtérie-Tétanos-Coqueluche-Polio, dose réduite, sans précision","Vaccin diphtérique (anatoxine, dose réduite), tétanique (anatoxine), coquelucheux (acellulaire multicomposé, 5 composants, dose réduite) et poliomyélitique (entier inactivé, trivalent), adsorbé",abstract,,ap d IPV T
 VAC0586,Ervebo,"Vaccin contre le virus Ebola Zaïre (rVSVΔG-ZEBOV-GP, vivant)",real,VAC1199,
@@ -856,7 +856,7 @@ VAC0926,FLUCELVAX,"Vaccin contre la grippe saisonnière inactivé trivalent, pro
 VAC0927,"Vaccin Covid 19 à ARNm, dose pédiatrique, sans précision","Vaccin anti-covid 19 à ARNm, dose pédiatrique",abstract,, COVID-mRNA-S-ORI-10
 VAC0928,"Vaccin Hépatite A vivant atténué, sans précision",Vaccin vivant atténué contre l'hépatite A,abstract,,HepA-LA
 VAC0929,"Vaccin Grippe quadrivalent inactivé, obtenu sur culture d’œufs, dose pédiatrique, sans précision","Seasonal influenza vaccine, quadrivalent, inactivated, obtained from egg culture, pediatric dose",abstract,,INF-ESUped4
-VAC0930,Ad5-nCoV COVID-19 INHALATION VACCINE,"Vaccin anti-covid 19 à vecteur viral non réplicatif, adénovirus de type 5, pour inhalation",real,VAC1135,
+VAC0930,CONVIDECIA AIR,"Vaccin anti-covid 19 à vecteur viral non réplicatif, adénovirus de type 5, pour inhalation",real,VAC1135,
 VAC0931,FLUBLOK QUADRIVALENT,Vaccin contre la grippe saisonnière recombinant quadrivalent,real,VAC0932,
 VAC0932,"Vaccin Grippe quadrivalent recombinant, sans précision",Vaccin contre la grippe saisonnière recombinant quadrivalent,abstract,,INF-R4
 VAC0933,"TICOVAC 2,7µg","Vaccin entier inactivé contre l'encéphalite à tiques, souche Neudörfl, dose adulte",real,VAC1038,
@@ -1016,7 +1016,7 @@ VAC1086,PNEUMUNE,"Vaccin pneumococcique polyosidique conjugué, 23-valent, séro
 VAC1087,HYPERTET,"Immunoglobuline humaine antitétanique, traitement post-exposition",real,VAC0497,
 VAC1088,HYPERRAB,"Immunoglobuline humaine antirabique, traitement post-exposition",real,VAC0358,
 VAC1089,HYPERHEB B,"Immunoglobuline humaine anti-hépatite B, traitement post-exposition",real,VAC0863,
-VAC1090,MENZB,Vaccin contre les méningocoques du sérogroupe B (à protéines de vésicules de membrane externe),real,VAC0149,
+VAC1090,MENZB,Meningococcal vaccine with outer membrane vesicle proteins,real,VAC0149,
 VAC1091,VARIZIG,Immunoglobuline humaine contre la virus de la varicelle (VZV),real,VAC0864,
 VAC1092,KAMRAB,Immunoglobuline humaine antirabique 150 UI/ml,real,VAC0358,
 VAC1093,HEPAGAM,Immunoglobuline humaine anti-hépatique B injectable,real,VAC0863,
@@ -1211,7 +1211,7 @@ VAC1281,PENTABIO,"Vaccin pédiatrique diphtérique (anatoxine, dose standard), t
 VAC1282,FLUBIO INFLUENZA HA,"Vaccin contre la grippe saisonnière trivalent inactivé, à antigène de surface",real,VAC0925,
 VAC1283,INDOVAC,"Vaccin anti-covid 19 à sous-unité protéique, protéine de pointe recombinante, voie intramusculaire",real,VAC1138,
 VAC1284,NUSAGARD,"Vaccin contre les papillomavirus humains à base de VLP (Virus Like Particles ou pseudo particules virales), quadrivalent (types 6, 11, 16 et 18), recombinant, adsorbé",real,VAC0859,
-VAC1285,NOPV2,"Vaccin poliomyélitique (vivant atténué, monovalent) contre les poliovirus 2, par voie orale",real,VAC0852,
+VAC1285,NOPV2,"Vaccin poliomyélitique (vivant atténué, monovalent) contre les poliovirus 2, par voie orale",real,VAC1562,
 VAC1286,VAKSIN COVID-19 BIO FARMA,"Vaccin anti-COVID-19 à sous-unité protéique, protéine de pointe recombinante (domaine RBD), administré par voie intramusculaire.",real,VAC1138,
 VAC1287,VAKSIN HEPATITIS B BIO FARMA,"Vaccin hépatite B, antigène de surface recombinante du virus de l'hépatite B (Ag HBs), sans précision",real,VAC0101,
 VAC1288,VAKSIN POLIOMYELITIS BIO FARMA,"Vaccin poliomyélitique (entier inactivé, trivalent)",real,VAC0270,
@@ -1235,7 +1235,7 @@ VAC1305,MRBEV,Vaccin vivant atténué contre la rougeole et la rubéole,real,VAC
 VAC1306,TYPHIBEV,"Typhoid vaccine, Vi antigen conjugated to CRM197 protein",real,VAC1425,
 VAC1307,JEEV 6 µg,"Vaccin entier inactivé contre l'encéphalite japonaise, préparé sur cellules Vero, 6 microgrammes",real,VAC1427,
 VAC1308,DT BIOLOGICAL E LTD,"Vaccin pédiatrique diphtérique (anatoxine, dose standard) et tétanique (anatoxine)",real,VAC0137,
-VAC1309,NOVEL ORAL (nOPV) TYPE 2 BIOLOGICAL E. LTD,"Vaccin poliomyélitique (vivant atténué, monovalent) contre les poliovirus 2, par voie orale",real,VAC0852,
+VAC1309,NOVEL ORAL (nOPV) TYPE 2 BIOLOGICAL E. LTD,"Vaccin poliomyélitique (vivant atténué, monovalent) contre les poliovirus 2, par voie orale",real,VAC1562,
 VAC1310,SII TD-VAC,"Vaccin diphtérique (anatoxine, dose réduite) et tétanique (anatoxine)",real,VAC0920,
 VAC1311,"Vaccin Méningocoques ACWXY conjugué, sans précision","Vaccin méningococcique polyosidique conjugué quadrivalent contre les sérogroupes A, C, W, X et Y",abstract,,MCV-A MCV-C MCV-Y MCV-W MCV-X
 VAC1312,TT SII,Vaccin tétanique (anatoxine),real,VAC0132,
@@ -1388,7 +1388,7 @@ VAC1458,TRIDIPIGEN,"Vaccin pédiatrique diphtérique (anatoxine, dose standard),
 VAC1459,TRINFAGEN N0.1,"Vaccin pédiatrique diphtérique (anatoxine, dose standard), tétanique (anatoxine) et poliomyélitique (entier inactivé, trivalent)",real,VAC0088,
 VAC1460,SOLGEN,"Vaccin pédiatrique diphtérique (anatoxine, dose standard), tétanique (anatoxine) et coquelucheux (entier inactivé)",real,VAC0136,
 VAC1461,DIFTET,"Vaccin pédiatrique diphtérique (anatoxine, dose standard) et tétanique (anatoxine)",real,VAC0137,
-VAC1462,PNU-IMUNE 14,"Pneumococcal unconjugated polysaccharide vaccine, 23-valent, serotypes 1, 2, 3, 4, 5, 6B, 7F, 8, 9N, 9V, 10A, 11A, 12F, 14, 15B, 17F, 18C, 19A, 19F, 20, 22F, 23F and 33F",real,VAC1551,
+VAC1462,PNU-IMUNE 14,"Pneumococcal unconjugated polysaccharide vaccine, 23-valent, serotypes 1, 2, 3, 4, 5, 6B, 7F, 8, 9N, 9V, 10A, 11A, 12F, 14, 15B, 17F, 18C, 19A, 19F, 20, 22F, 23F, 25F and 33F",real,VAC1564,
 VAC1463,FREEZE-DRIED BCG VACCINE JAPAN,Vaccin contre la tuberculose (vivant atténué),real,VAC0134,
 VAC1464,FLUBRON VACCINE,"Vaccin contre la grippe saisonnière à virus entier inactivé, obtenu par culture d’œufs",real,VAC0820,
 VAC1465,PERDIPIGEN,"Vaccin pédiatrique diphtérique (anatoxine, dose standard) et coquelucheux (entier inactivé)",real,VAC1549,
@@ -1477,7 +1477,7 @@ VAC1547,"Vaccin diphtérie (dose standard), tétanique (anatoxine), coquelucheux
 VAC1548,"Vaccin grippe, ARN, trivalent, sans précision","Influenza vaccine, RNA-based, trivalent, unspecified",abstract,,Inf-RNA3
 VAC1549,"Vaccin pédiatrique diphtérique (anatoxine, dose standard) et coquelucheux (entier inactivé)","Diphtheria vaccine (toxoid, standard dose) and pertussis (whole-cell inactivated), paediatric",abstract,,wP T
 VAC1550,"Vaccin entier inactivé contre l'encéphalite à tiques, souche K23, 0,25 mL","Tick-borne encephalitis vaccine, whole-virus inactivated, K23 strain, 0,25 mL",abstract,,TBE-K23-25
-VAC1551,"Vaccin pneumococcique polyosidique non conjugué, 23-valent, sérotypes 1, 2, 3, 4, 5, 6B, 7F, 8, 9N, 9V, 10A, 11A, 12F, 14, 15B, 17F, 18C, 19A, 19F, 20, 22F, 23F et 33F","Pneumococcal unconjugated polysaccharide vaccine, 23-valent, serotypes 1, 2, 3, 4, 5, 6B, 7F, 8, 9N, 9V, 10A, 11A, 12F, 14, 15B, 17F, 18C, 19A, 19F, 20, 22F, 23F and 33F",abstract,,PPSV-01 PPSV-02 PPSV-03 PPSV-04 PPSV-05 PPSV-06B PPSV-07F PPSV-08 PPSV-09N PPSV-12F PPSV-14 PPSV-18C PPSV-19F PPSV-06A
+VAC1551,"Vaccin pneumococcique polyosidique non conjugué, 23-valent, sérotypes 1, 2, 3, 4, 5, 6B, 7F, 8, 9N, 9V, 10A, 11A, 12F, 14, 15B, 17F, 18C, 19A, 19F, 20, 22F, 23F et 33F","Pneumococcal polysaccharide conjugate vaccine, 13-valent, adsorbed, serotypes 1, 3, 4 , 5, 6A, 6B, 7F, 9V, 14, 18C, 19A, 19F and 23F",real,VAC0997,
 VAC1552,"Vaccin diphtérique (anatoxine, dose standard), tétanique (anatoxine) et hépatite B","Diphtheria vaccine (anatoxin, standard dose), tetanus vaccine (anatoxin) and hepatitis B vaccine",abstract,,T rHBsAg D
 VAC1553,"Vaccin contre Escherichia coli, Klebsiella pneumoniæ, Enterococcus fæcalis, Morganella morganii, Proteus mirabilis","Urinary tract infections vaccine, Escherichia coli, Klebsiella pneumoniæ, Enterococcus fæcalis, Morganella morganii, Proteus mirabilis",abstract,,Eco Kpn Efa Mmo Pmi
 VAC1554,VAXRABEO,"Vaccin rabique entier inactivé, préparé sur culture de cellules Vero (PVRV), souche Wistar, inactivation par la ß-propiolactone",real,VAC1116,
@@ -1488,3 +1488,8 @@ VAC1558,EUTYPH-C,"Typhoid vaccine, Vi antigen conjugated to CRM197 protein",real
 VAC1559,EUVICHOL,"Vaccin cholérique, oral, bivalent constitué de cellules entières tuées de Vibrio cholerae O1 (classique et El Tor) et O139",real,VAC1257,
 VAC1560,RECOMBIVAX HB ADULT,"Vaccin recombinant contre l'hépatite B, dose adulte",real,VAC0914,
 VAC1561,HEPA-B INJECTION PEDIATRIC,"Vaccin recombinant contre l'hépatite B, dose pédiatrique",real,VAC0914,
+VAC1562,"Poliomyelitis nOPV2 Sabin monovalent oral vaccine type 2, unspecified","Monovalent oral polio vaccine, type 2 – nOPV2, unspecified",abstract,,nOPV2
+VAC1563,PNEUBEVAX 14,"Pneumococcal conjugated polysaccharide vaccine, 14-valent, serotypes 1, 3, 4, 5, 6B, 7F, 9V, 14, 18C, 19A, 19F, 23F, 22F and 33F",real,VAC1566,
+VAC1564,"Pneumococcal unconjugated polysaccharide vaccine, 23-valent, serotypes 1, 2, 3, 4, 5, 6B, 7F, 8, 9N, 9V, 10A, 11A, 12F, 14, 15B, 17F, 18C, 19A, 19F, 20, 22F, 23F, 25F and 33F","Pneumococcal unconjugated polysaccharide vaccine, 23-valent, serotypes 1, 2, 3, 4, 5, 6B, 7F, 8, 9N, 9V, 10A, 11A, 12F, 14, 15B, 17F, 18C, 19A, 19F, 20, 22F, 23F, 25F and 33F",abstract,,PPSV-01 PPSV-02 PPSV-03 PPSV-04 PPSV-07F PPSV-08 PPSV-09N PPSV-12F PPSV-14 PPSV-18C PPSV-19F PPSV-23F PPSV-06A PPSV-25F
+VAC1565,"Smallpox vaccine, unspecified","Smallpox vaccine, unspecified",abstract,,POX
+VAC1566,"Pneumococcal conjugated polysaccharide vaccine, 14-valent, serotypes 1, 3, 4, 5, 6B, 7F, 9V, 14, 18C, 19A, 19F, 22F, 23F and 33F","Pneumococcal conjugated polysaccharide vaccine, 14-valent, serotypes 1, 3, 4, 5, 6B, 7F, 9V, 14, 18C, 19A, 19F, 22F, 23F and 33F",abstract,,PCV-01 PCV-03 PCV-04 PCV-05 PCV-06B PCV-07F PCV-09V PCV-14 PCV-18C PCV-19A PCV-19F PCV-22F PCV-23F PCV-33F

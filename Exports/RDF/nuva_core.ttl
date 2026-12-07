@@ -7,7 +7,7 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <http://ivci.org/NUVA> a owl:Ontology ;
-    owl:versionInfo "2026-11-10" .
+    owl:versionInfo "2026-12-07" .
 
 nuva:NUVACode a owl:Class ;
     rdfs:label "NUVA Code" ;
@@ -3959,9 +3959,9 @@ nuva:VAC0579 a owl:Class ;
         "VAC0579"^^xsd:string .
 
 nuva:VAC0580 a owl:Class ;
-    rdfs:label "CLAIRYG" ;
+    rdfs:label "CLAIRYG 100 mg/mL" ;
     dcterms:created "2021-07-19"^^xsd:date ;
-    dcterms:modified "2026-09-18"^^xsd:date ;
+    dcterms:modified "2026-12-07"^^xsd:date ;
     rdfs:subClassOf nuva:VAC0862 ;
     skos:notation "0580"^^nuva:NUVACode,
         "VAC0580"^^xsd:string .
@@ -6234,9 +6234,9 @@ nuva:VAC0928 a owl:Class ;
         "VAC0928"^^xsd:string .
 
 nuva:VAC0930 a owl:Class ;
-    rdfs:label "Ad5-nCoV COVID-19 INHALATION VACCINE" ;
+    rdfs:label "CONVIDECIA AIR" ;
     dcterms:created "2022-05-06"^^xsd:date ;
-    dcterms:modified "2026-09-18"^^xsd:date ;
+    dcterms:modified "2026-12-07"^^xsd:date ;
     rdfs:subClassOf nuva:VAC1135 ;
     skos:notation "0930"^^nuva:NUVACode,
         "VAC0930"^^xsd:string .
@@ -7878,8 +7878,8 @@ nuva:VAC1284 a owl:Class ;
 nuva:VAC1285 a owl:Class ;
     rdfs:label "NOPV2" ;
     dcterms:created "2025-03-04"^^xsd:date ;
-    dcterms:modified "2026-09-18"^^xsd:date ;
-    rdfs:subClassOf nuva:VAC0852 ;
+    dcterms:modified "2026-12-07"^^xsd:date ;
+    rdfs:subClassOf nuva:VAC1562 ;
     skos:notation "1285"^^nuva:NUVACode,
         "VAC1285"^^xsd:string .
 
@@ -8070,8 +8070,8 @@ nuva:VAC1308 a owl:Class ;
 nuva:VAC1309 a owl:Class ;
     rdfs:label "NOVEL ORAL (nOPV) TYPE 2 BIOLOGICAL E. LTD" ;
     dcterms:created "2025-03-12"^^xsd:date ;
-    dcterms:modified "2026-09-18"^^xsd:date ;
-    rdfs:subClassOf nuva:VAC0852 ;
+    dcterms:modified "2026-12-07"^^xsd:date ;
+    rdfs:subClassOf nuva:VAC1562 ;
     skos:notation "1309"^^nuva:NUVACode,
         "VAC1309"^^xsd:string .
 
@@ -9115,8 +9115,8 @@ nuva:VAC1461 a owl:Class ;
 nuva:VAC1462 a owl:Class ;
     rdfs:label "PNU-IMUNE 14" ;
     dcterms:created "2025-07-30"^^xsd:date ;
-    dcterms:modified "2026-10-04"^^xsd:date ;
-    rdfs:subClassOf nuva:VAC1551 ;
+    dcterms:modified "2026-12-07"^^xsd:date ;
+    rdfs:subClassOf nuva:VAC1564 ;
     skos:notation "1462"^^nuva:NUVACode,
         "VAC1462"^^xsd:string .
 
@@ -9581,6 +9581,14 @@ nuva:VAC1530 a owl:Class ;
     skos:notation "1530"^^nuva:NUVACode,
         "VAC1530"^^xsd:string .
 
+nuva:VAC1551 a owl:Class ;
+    rdfs:label "IPNEUCIA" ;
+    dcterms:created "2026-09-22"^^xsd:date ;
+    dcterms:modified "2026-12-07"^^xsd:date ;
+    rdfs:subClassOf nuva:VAC0997 ;
+    skos:notation "1551"^^nuva:NUVACode,
+        "VAC1551"^^xsd:string .
+
 nuva:VAC1554 a owl:Class ;
     rdfs:label "VAXRABEO" ;
     dcterms:created "2026-09-23"^^xsd:date ;
@@ -9637,6 +9645,23 @@ nuva:VAC1561 a owl:Class ;
     rdfs:subClassOf nuva:VAC0914 ;
     skos:notation "1561"^^nuva:NUVACode,
         "VAC1561"^^xsd:string .
+
+nuva:VAC1563 a owl:Class ;
+    rdfs:label "PNEUBEVAX 14" ;
+    dcterms:created "2026-11-18"^^xsd:date ;
+    dcterms:modified "2026-12-07"^^xsd:date ;
+    rdfs:subClassOf nuva:VAC1566 ;
+    skos:notation "1563"^^nuva:NUVACode,
+        "VAC1563"^^xsd:string .
+
+nuva:VAC1565 a owl:Class ;
+    rdfs:label "Smallpox vaccine, unspecified"@en ;
+    nuvs:containsValence nuva:VAL418 ;
+    dcterms:created "2026-11-26"^^xsd:date ;
+    dcterms:modified "2026-12-07"^^xsd:date ;
+    rdfs:subClassOf nuva:Vaccine ;
+    skos:notation "1565"^^nuva:NUVACode,
+        "VAC1565"^^xsd:string .
 
 nuva:VAL120 a owl:Class ;
     rdfs:label "Meningococcal valence, polyvalent, unconjugated polysaccharide"@en ;
@@ -9871,27 +9896,6 @@ nuva:VAC0944 a owl:Class ;
     rdfs:subClassOf nuva:Vaccine ;
     skos:notation "0944"^^nuva:NUVACode,
         "VAC0944"^^xsd:string .
-
-nuva:VAC0997 a owl:Class ;
-    rdfs:label "Pneumococcal 13-valent conjugate vaccine, unspecified"@en ;
-    nuvs:containsValence nuva:VAL186,
-        nuva:VAL187,
-        nuva:VAL188,
-        nuva:VAL189,
-        nuva:VAL190,
-        nuva:VAL191,
-        nuva:VAL192,
-        nuva:VAL194,
-        nuva:VAL198,
-        nuva:VAL200,
-        nuva:VAL201,
-        nuva:VAL202,
-        nuva:VAL204 ;
-    dcterms:created "2022-07-26"^^xsd:date ;
-    dcterms:modified "2024-04-15"^^xsd:date ;
-    rdfs:subClassOf nuva:Vaccine ;
-    skos:notation "0997"^^nuva:NUVACode,
-        "VAC0997"^^xsd:string .
 
 nuva:VAC1044 a owl:Class ;
     rdfs:label "COVID-19 vaccine, whole virion inactivated, unspecified"@en ;
@@ -11245,28 +11249,6 @@ nuva:VAC1550 a owl:Class ;
     skos:notation "1550"^^nuva:NUVACode,
         "VAC1550"^^xsd:string .
 
-nuva:VAC1551 a owl:Class ;
-    rdfs:label "Pneumococcal unconjugated polysaccharide vaccine, 23-valent, serotypes 1, 2, 3, 4, 5, 6B, 7F, 8, 9N, 9V, 10A, 11A, 12F, 14, 15B, 17F, 18C, 19A, 19F, 20, 22F, 23F and 33F"@en ;
-    nuvs:containsValence nuva:VAL206,
-        nuva:VAL207,
-        nuva:VAL208,
-        nuva:VAL209,
-        nuva:VAL210,
-        nuva:VAL211,
-        nuva:VAL212,
-        nuva:VAL213,
-        nuva:VAL214,
-        nuva:VAL218,
-        nuva:VAL219,
-        nuva:VAL223,
-        nuva:VAL225,
-        nuva:VAL232 ;
-    dcterms:created "2026-09-22"^^xsd:date ;
-    dcterms:modified "2026-10-04"^^xsd:date ;
-    rdfs:subClassOf nuva:Vaccine ;
-    skos:notation "1551"^^nuva:NUVACode,
-        "VAC1551"^^xsd:string .
-
 nuva:VAC1552 a owl:Class ;
     rdfs:label "Diphtheria vaccine (anatoxin, standard dose), tetanus vaccine (anatoxin) and hepatitis B vaccine"@en ;
     nuvs:containsValence nuva:VAL067,
@@ -11299,6 +11281,50 @@ nuva:VAC1555 a owl:Class ;
     rdfs:subClassOf nuva:Vaccine ;
     skos:notation "1555"^^nuva:NUVACode,
         "VAC1555"^^xsd:string .
+
+nuva:VAC1564 a owl:Class ;
+    rdfs:label "Pneumococcal unconjugated polysaccharide vaccine, 23-valent, serotypes 1, 2, 3, 4, 5, 6B, 7F, 8, 9N, 9V, 10A, 11A, 12F, 14, 15B, 17F, 18C, 19A, 19F, 20, 22F, 23F, 25F and 33F"@en ;
+    nuvs:containsValence nuva:VAL206,
+        nuva:VAL207,
+        nuva:VAL208,
+        nuva:VAL209,
+        nuva:VAL212,
+        nuva:VAL213,
+        nuva:VAL214,
+        nuva:VAL218,
+        nuva:VAL219,
+        nuva:VAL223,
+        nuva:VAL225,
+        nuva:VAL228,
+        nuva:VAL232,
+        nuva:VAL453 ;
+    dcterms:created "2026-11-20"^^xsd:date ;
+    dcterms:modified "2026-12-07"^^xsd:date ;
+    rdfs:subClassOf nuva:Vaccine ;
+    skos:notation "1564"^^nuva:NUVACode,
+        "VAC1564"^^xsd:string .
+
+nuva:VAC1566 a owl:Class ;
+    rdfs:label "Pneumococcal conjugated polysaccharide vaccine, 14-valent, serotypes 1, 3, 4, 5, 6B, 7F, 9V, 14, 18C, 19A, 19F, 22F, 23F and 33F"@en ;
+    nuvs:containsValence nuva:VAL186,
+        nuva:VAL187,
+        nuva:VAL188,
+        nuva:VAL189,
+        nuva:VAL191,
+        nuva:VAL192,
+        nuva:VAL194,
+        nuva:VAL198,
+        nuva:VAL200,
+        nuva:VAL201,
+        nuva:VAL202,
+        nuva:VAL203,
+        nuva:VAL204,
+        nuva:VAL205 ;
+    dcterms:created "2026-12-07"^^xsd:date ;
+    dcterms:modified "2026-12-07"^^xsd:date ;
+    rdfs:subClassOf nuva:Vaccine ;
+    skos:notation "1566"^^nuva:NUVACode,
+        "VAC1566"^^xsd:string .
 
 nuva:VAL000 a owl:Class ;
     rdfs:label "Parent for deprecated valences"@en ;
@@ -11971,6 +11997,14 @@ nuva:VAL180 a owl:Class ;
     rdfs:subClassOf nuva:VAL303 ;
     skos:altLabel "COVID-mRNA-S-ORI-100"@en ;
     skos:notation "VAL180"^^xsd:string .
+
+nuva:VAL210 a owl:Class ;
+    rdfs:label "Pneumococcal valence, polysaccharide unconjugated, serotype 5"@en ;
+    dcterms:created "2022-03-28"^^xsd:date ;
+    dcterms:modified "2025-04-29"^^xsd:date ;
+    rdfs:subClassOf nuva:VAL185 ;
+    skos:altLabel "PPSV-05"@en ;
+    skos:notation "VAL210"^^xsd:string .
 
 nuva:VAL215 a owl:Class ;
     rdfs:label "Pneumococcal valence, polysaccharide unconjugated, serotype 9V"@en ;
@@ -13172,6 +13206,30 @@ nuva:VAL450 a owl:Class ;
     skos:altLabel "HNSCC-HPVneg"@en ;
     skos:notation "VAL450"^^xsd:string .
 
+nuva:VAL451 a owl:Class ;
+    rdfs:label "Polio valence, live attenuated, new generation, oral, monovalent, no further details given"@en ;
+    dcterms:created "2026-11-17"^^xsd:date ;
+    dcterms:modified "2026-12-07"^^xsd:date ;
+    rdfs:subClassOf nuva:VAL042 ;
+    skos:altLabel "nOPV"@en ;
+    skos:notation "VAL451"^^xsd:string .
+
+nuva:VAL452 a owl:Class ;
+    rdfs:label "Valence poliomyelitis, live attenuated, new generation, oral, monovalent, type 2"@en ;
+    dcterms:created "2026-11-17"^^xsd:date ;
+    dcterms:modified "2026-12-07"^^xsd:date ;
+    rdfs:subClassOf nuva:VAL451 ;
+    skos:altLabel "nOPV2"@en ;
+    skos:notation "VAL452"^^xsd:string .
+
+nuva:VAL453 a owl:Class ;
+    rdfs:label "Pneumococcal valence, polysaccharide unconjugated, serotype 25F"@en ;
+    dcterms:created "2026-11-20"^^xsd:date ;
+    dcterms:modified "2026-12-07"^^xsd:date ;
+    rdfs:subClassOf nuva:VAL185 ;
+    skos:altLabel "PPSV-25F"@en ;
+    skos:notation "VAL453"^^xsd:string .
+
 nuvs:containsValence a owl:ObjectProperty ;
     rdfs:domain nuva:Vaccine ;
     rdfs:range nuva:Valence .
@@ -13304,6 +13362,15 @@ nuva:VAC0829 a owl:Class ;
     skos:notation "0829"^^nuva:NUVACode,
         "VAC0829"^^xsd:string .
 
+nuva:VAC0852 a owl:Class ;
+    rdfs:label "Poliomyelitis mOPV2 Sabin monovalent oral vaccine type 2, unspecified"@en ;
+    nuvs:containsValence nuva:VAL033 ;
+    dcterms:created "2022-03-03"^^xsd:date ;
+    dcterms:modified "2026-09-10"^^xsd:date ;
+    rdfs:subClassOf nuva:Vaccine ;
+    skos:notation "0852"^^nuva:NUVACode,
+        "VAC0852"^^xsd:string .
+
 nuva:VAC0853 a owl:Class ;
     rdfs:label "Poliomyelitis mOPV1 Sabin monovalent oral vaccine type 1, unspecified"@en ;
     nuvs:containsValence nuva:VAL132 ;
@@ -13377,6 +13444,27 @@ nuva:VAC0919 a owl:Class ;
     rdfs:subClassOf nuva:Vaccine ;
     skos:notation "0919"^^nuva:NUVACode,
         "VAC0919"^^xsd:string .
+
+nuva:VAC0997 a owl:Class ;
+    rdfs:label "Pneumococcal 13-valent conjugate vaccine, unspecified"@en ;
+    nuvs:containsValence nuva:VAL186,
+        nuva:VAL187,
+        nuva:VAL188,
+        nuva:VAL189,
+        nuva:VAL190,
+        nuva:VAL191,
+        nuva:VAL192,
+        nuva:VAL194,
+        nuva:VAL198,
+        nuva:VAL200,
+        nuva:VAL201,
+        nuva:VAL202,
+        nuva:VAL204 ;
+    dcterms:created "2022-07-26"^^xsd:date ;
+    dcterms:modified "2024-04-15"^^xsd:date ;
+    rdfs:subClassOf nuva:Vaccine ;
+    skos:notation "0997"^^nuva:NUVACode,
+        "VAC0997"^^xsd:string .
 
 nuva:VAC1037 a owl:Class ;
     rdfs:label "Tick-borne encephalitis vaccine, Neudörfl strain, paediatric dose, unspecified"@en ;
@@ -13710,6 +13798,15 @@ nuva:VAC1541 a owl:Class ;
     skos:notation "1541"^^nuva:NUVACode,
         "VAC1541"^^xsd:string .
 
+nuva:VAC1562 a owl:Class ;
+    rdfs:label "Poliomyelitis nOPV2 Sabin monovalent oral vaccine type 2, unspecified"@en ;
+    nuvs:containsValence nuva:VAL452 ;
+    dcterms:created "2026-11-18"^^xsd:date ;
+    dcterms:modified "2026-12-07"^^xsd:date ;
+    rdfs:subClassOf nuva:Vaccine ;
+    skos:notation "1562"^^nuva:NUVACode,
+        "VAC1562"^^xsd:string .
+
 nuva:VAL009 a owl:Class ;
     rdfs:label "Malaria valence, sporozoite surface protein"@en ;
     dcterms:created "2021-07-19"^^xsd:date ;
@@ -13886,13 +13983,13 @@ nuva:VAL183 a owl:Class ;
     skos:altLabel "MUMPS"@en ;
     skos:notation "VAL183"^^xsd:string .
 
-nuva:VAL210 a owl:Class ;
-    rdfs:label "Pneumococcal valence, polysaccharide unconjugated, serotype 5"@en ;
+nuva:VAL211 a owl:Class ;
+    rdfs:label "Pneumococcal valence, polysaccharide unconjugated, serotype 6B"@en ;
     dcterms:created "2022-03-28"^^xsd:date ;
     dcterms:modified "2025-04-29"^^xsd:date ;
     rdfs:subClassOf nuva:VAL185 ;
-    skos:altLabel "PPSV-05"@en ;
-    skos:notation "VAL210"^^xsd:string .
+    skos:altLabel "PPSV-06B"@en ;
+    skos:notation "VAL211"^^xsd:string .
 
 nuva:VAL221 a owl:Class ;
     rdfs:label "Pneumococcal valence, polysaccharide unconjugated, serotype 15F"@en ;
@@ -14141,14 +14238,6 @@ nuva:VAL414 a owl:Class ;
     rdfs:subClassOf nuva:Valence ;
     skos:altLabel "DIPH"@en ;
     skos:notation "VAL414"^^xsd:string .
-
-nuva:VAL418 a owl:Class ;
-    rdfs:label "Smallpox valence, unspecified"@en ;
-    dcterms:created "2025-04-29"^^xsd:date ;
-    dcterms:modified "2026-09-24"^^xsd:date ;
-    rdfs:subClassOf nuva:Valence ;
-    skos:altLabel "POX"@en ;
-    skos:notation "VAL418"^^xsd:string .
 
 nuva:VAL419 a owl:Class ;
     rdfs:label "Botulism valence, unspecified"@en ;
@@ -14672,14 +14761,6 @@ nuva:VAL199 a owl:Class ;
     skos:altLabel "PCV-15B"@en ;
     skos:notation "VAL199"^^xsd:string .
 
-nuva:VAL211 a owl:Class ;
-    rdfs:label "Pneumococcal valence, polysaccharide unconjugated, serotype 6B"@en ;
-    dcterms:created "2022-03-28"^^xsd:date ;
-    dcterms:modified "2025-04-29"^^xsd:date ;
-    rdfs:subClassOf nuva:VAL185 ;
-    skos:altLabel "PPSV-06B"@en ;
-    skos:notation "VAL211"^^xsd:string .
-
 nuva:VAL217 a owl:Class ;
     rdfs:label "Pneumococcal valence, polysaccharide unconjugated, serotype 11A"@en ;
     dcterms:created "2022-03-28"^^xsd:date ;
@@ -14687,14 +14768,6 @@ nuva:VAL217 a owl:Class ;
     rdfs:subClassOf nuva:VAL185 ;
     skos:altLabel "PPSV-11A"@en ;
     skos:notation "VAL217"^^xsd:string .
-
-nuva:VAL228 a owl:Class ;
-    rdfs:label "Pneumococcal valence, polysaccharide unconjugated, serotype 23F"@en ;
-    dcterms:created "2022-03-28"^^xsd:date ;
-    dcterms:modified "2025-04-29"^^xsd:date ;
-    rdfs:subClassOf nuva:VAL185 ;
-    skos:altLabel "PPSV-23F"@en ;
-    skos:notation "VAL228"^^xsd:string .
 
 nuva:VAL230 a owl:Class ;
     rdfs:label "Influenza valence, quadrivalent, inactivated, split or subunit, unspecified"@en ;
@@ -14856,6 +14929,14 @@ nuva:VAL406 a owl:Class ;
     skos:altLabel "COVID-mRNA-S-OMI-KP.2"@en ;
     skos:notation "VAL406"^^xsd:string .
 
+nuva:VAL418 a owl:Class ;
+    rdfs:label "Smallpox valence, unspecified"@en ;
+    dcterms:created "2025-04-29"^^xsd:date ;
+    dcterms:modified "2026-09-24"^^xsd:date ;
+    rdfs:subClassOf nuva:Valence ;
+    skos:altLabel "POX"@en ;
+    skos:notation "VAL418"^^xsd:string .
+
 nuva:VAL448 a owl:Class ;
     rdfs:label "Leptospira valence, unspecified"@en ;
     dcterms:created "2026-09-16"^^xsd:date ;
@@ -14938,15 +15019,6 @@ nuva:VAC0817 a owl:Class ;
     rdfs:subClassOf nuva:Vaccine ;
     skos:notation "0817"^^nuva:NUVACode,
         "VAC0817"^^xsd:string .
-
-nuva:VAC0852 a owl:Class ;
-    rdfs:label "Poliomyelitis mOPV2 Sabin monovalent oral vaccine type 2, unspecified"@en ;
-    nuvs:containsValence nuva:VAL033 ;
-    dcterms:created "2022-03-03"^^xsd:date ;
-    dcterms:modified "2026-09-10"^^xsd:date ;
-    rdfs:subClassOf nuva:Vaccine ;
-    skos:notation "0852"^^nuva:NUVACode,
-        "VAC0852"^^xsd:string .
 
 nuva:VAC0910 a owl:Class ;
     rdfs:label "Hepatitis A inactivated vaccine, adult dose, unspecified"@en ;
@@ -15084,14 +15156,6 @@ nuva:VAL037 a owl:Class ;
     skos:altLabel "MPV-A"@en ;
     skos:notation "VAL037"^^xsd:string .
 
-nuva:VAL042 a owl:Class ;
-    rdfs:label "Polio valence, unspecified"@en ;
-    dcterms:created "2021-07-19"^^xsd:date ;
-    dcterms:modified "2026-09-12"^^xsd:date ;
-    rdfs:subClassOf nuva:Valence ;
-    skos:altLabel "POLIO"@en ;
-    skos:notation "VAL042"^^xsd:string .
-
 nuva:VAL043 a owl:Class ;
     rdfs:label "COVID-19 valence, mRNA encoding the SARS-CoV-2 spike protein, authorized"@en ;
     dcterms:created "2021-07-19"^^xsd:date ;
@@ -15180,22 +15244,6 @@ nuva:VAL182 a owl:Class ;
     skos:altLabel "MEAS"@en ;
     skos:notation "VAL182"^^xsd:string .
 
-nuva:VAL203 a owl:Class ;
-    rdfs:label "Pneumococcal valence, polysaccharide conjugate, serotype 22F"@en ;
-    dcterms:created "2022-03-28"^^xsd:date ;
-    dcterms:modified "2025-04-29"^^xsd:date ;
-    rdfs:subClassOf nuva:VAL184 ;
-    skos:altLabel "PCV-22F"@en ;
-    skos:notation "VAL203"^^xsd:string .
-
-nuva:VAL205 a owl:Class ;
-    rdfs:label "Pneumococcal valence, polysaccharide conjugate, serotype 33F"@en ;
-    dcterms:created "2022-03-28"^^xsd:date ;
-    dcterms:modified "2025-04-29"^^xsd:date ;
-    rdfs:subClassOf nuva:VAL184 ;
-    skos:altLabel "PCV-33F"@en ;
-    skos:notation "VAL205"^^xsd:string .
-
 nuva:VAL206 a owl:Class ;
     rdfs:label "Pneumococcal valence, polysaccharide unconjugated, serotype 1"@en ;
     dcterms:created "2022-03-28"^^xsd:date ;
@@ -15283,6 +15331,14 @@ nuva:VAL225 a owl:Class ;
     rdfs:subClassOf nuva:VAL185 ;
     skos:altLabel "PPSV-19F"@en ;
     skos:notation "VAL225"^^xsd:string .
+
+nuva:VAL228 a owl:Class ;
+    rdfs:label "Pneumococcal valence, polysaccharide unconjugated, serotype 23F"@en ;
+    dcterms:created "2022-03-28"^^xsd:date ;
+    dcterms:modified "2025-04-29"^^xsd:date ;
+    rdfs:subClassOf nuva:VAL185 ;
+    skos:altLabel "PPSV-23F"@en ;
+    skos:notation "VAL228"^^xsd:string .
 
 nuva:VAL240 a owl:Class ;
     rdfs:label "Human Papillomavirus valence, VLP, type 16"@en ;
@@ -15544,6 +15600,14 @@ nuva:VAL034 a owl:Class ;
     skos:altLabel "d"@en ;
     skos:notation "VAL034"^^xsd:string .
 
+nuva:VAL042 a owl:Class ;
+    rdfs:label "Polio valence, unspecified"@en ;
+    dcterms:created "2021-07-19"^^xsd:date ;
+    dcterms:modified "2026-09-12"^^xsd:date ;
+    rdfs:subClassOf nuva:Valence ;
+    skos:altLabel "POLIO"@en ;
+    skos:notation "VAL042"^^xsd:string .
+
 nuva:VAL068 a owl:Class ;
     rdfs:label "Hepatitis B valence, unspecified"@en ;
     dcterms:created "2021-07-19"^^xsd:date ;
@@ -15592,14 +15656,6 @@ nuva:VAL164 a owl:Class ;
     skos:altLabel "COVID-non-live"@en ;
     skos:notation "VAL164"^^xsd:string .
 
-nuva:VAL187 a owl:Class ;
-    rdfs:label "Pneumococcal valence, polysaccharide conjugate, serotype 3"@en ;
-    dcterms:created "2022-03-28"^^xsd:date ;
-    dcterms:modified "2025-04-29"^^xsd:date ;
-    rdfs:subClassOf nuva:VAL184 ;
-    skos:altLabel "PCV-03"@en ;
-    skos:notation "VAL187"^^xsd:string .
-
 nuva:VAL190 a owl:Class ;
     rdfs:label "Pneumococcal valence, polysaccharide conjugate, serotype 6A"@en ;
     dcterms:created "2022-03-28"^^xsd:date ;
@@ -15607,6 +15663,22 @@ nuva:VAL190 a owl:Class ;
     rdfs:subClassOf nuva:VAL184 ;
     skos:altLabel "PCV-06A"@en ;
     skos:notation "VAL190"^^xsd:string .
+
+nuva:VAL203 a owl:Class ;
+    rdfs:label "Pneumococcal valence, polysaccharide conjugate, serotype 22F"@en ;
+    dcterms:created "2022-03-28"^^xsd:date ;
+    dcterms:modified "2025-04-29"^^xsd:date ;
+    rdfs:subClassOf nuva:VAL184 ;
+    skos:altLabel "PCV-22F"@en ;
+    skos:notation "VAL203"^^xsd:string .
+
+nuva:VAL205 a owl:Class ;
+    rdfs:label "Pneumococcal valence, polysaccharide conjugate, serotype 33F"@en ;
+    dcterms:created "2022-03-28"^^xsd:date ;
+    dcterms:modified "2025-04-29"^^xsd:date ;
+    rdfs:subClassOf nuva:VAL184 ;
+    skos:altLabel "PCV-33F"@en ;
+    skos:notation "VAL205"^^xsd:string .
 
 nuva:VAL257 a owl:Class ;
     rdfs:label "Rabies valence, inactivated, whole virion, cell culture-based, unspecified"@en ;
@@ -15722,45 +15794,13 @@ nuva:VAL136 a owl:Class ;
     skos:altLabel "MCV-W"@en ;
     skos:notation "VAL136"^^xsd:string .
 
-nuva:VAL186 a owl:Class ;
-    rdfs:label "Pneumococcal valence, polysaccharide conjugate, serotype 1"@en ;
+nuva:VAL187 a owl:Class ;
+    rdfs:label "Pneumococcal valence, polysaccharide conjugate, serotype 3"@en ;
     dcterms:created "2022-03-28"^^xsd:date ;
     dcterms:modified "2025-04-29"^^xsd:date ;
     rdfs:subClassOf nuva:VAL184 ;
-    skos:altLabel "PCV-01"@en ;
-    skos:notation "VAL186"^^xsd:string .
-
-nuva:VAL188 a owl:Class ;
-    rdfs:label "Pneumococcal valence, polysaccharide conjugate, serotype 4"@en ;
-    dcterms:created "2022-03-28"^^xsd:date ;
-    dcterms:modified "2025-04-29"^^xsd:date ;
-    rdfs:subClassOf nuva:VAL184 ;
-    skos:altLabel "PCV-04"@en ;
-    skos:notation "VAL188"^^xsd:string .
-
-nuva:VAL189 a owl:Class ;
-    rdfs:label "Pneumococcal valence, polysaccharide conjugate, serotype 5"@en ;
-    dcterms:created "2022-03-28"^^xsd:date ;
-    dcterms:modified "2025-04-29"^^xsd:date ;
-    rdfs:subClassOf nuva:VAL184 ;
-    skos:altLabel "PCV-05"@en ;
-    skos:notation "VAL189"^^xsd:string .
-
-nuva:VAL200 a owl:Class ;
-    rdfs:label "Pneumococcal valence, polysaccharide conjugate, serotype 18C"@en ;
-    dcterms:created "2022-03-28"^^xsd:date ;
-    dcterms:modified "2025-04-29"^^xsd:date ;
-    rdfs:subClassOf nuva:VAL184 ;
-    skos:altLabel "PCV-18C"@en ;
-    skos:notation "VAL200"^^xsd:string .
-
-nuva:VAL201 a owl:Class ;
-    rdfs:label "Pneumococcal valence, polysaccharide conjugate, serotype 19A"@en ;
-    dcterms:created "2022-03-28"^^xsd:date ;
-    dcterms:modified "2025-04-29"^^xsd:date ;
-    rdfs:subClassOf nuva:VAL184 ;
-    skos:altLabel "PCV-19A"@en ;
-    skos:notation "VAL201"^^xsd:string .
+    skos:altLabel "PCV-03"@en ;
+    skos:notation "VAL187"^^xsd:string .
 
 nuva:VAL266 a owl:Class ;
     rdfs:label "Meningococcal C valence, polysaccharide tetanus toxoid conjugated"@en ;
@@ -15853,53 +15893,45 @@ nuva:VAL150 a owl:Class ;
     skos:altLabel "Den"@en ;
     skos:notation "VAL150"^^xsd:string .
 
-nuva:VAL191 a owl:Class ;
-    rdfs:label "Pneumococcal valence, polysaccharide conjugate, serotype 6B"@en ;
+nuva:VAL186 a owl:Class ;
+    rdfs:label "Pneumococcal valence, polysaccharide conjugate, serotype 1"@en ;
     dcterms:created "2022-03-28"^^xsd:date ;
     dcterms:modified "2025-04-29"^^xsd:date ;
     rdfs:subClassOf nuva:VAL184 ;
-    skos:altLabel "PCV-06B"@en ;
-    skos:notation "VAL191"^^xsd:string .
+    skos:altLabel "PCV-01"@en ;
+    skos:notation "VAL186"^^xsd:string .
 
-nuva:VAL192 a owl:Class ;
-    rdfs:label "Pneumococcal valence, polysaccharide conjugate, serotype 7F"@en ;
+nuva:VAL188 a owl:Class ;
+    rdfs:label "Pneumococcal valence, polysaccharide conjugate, serotype 4"@en ;
     dcterms:created "2022-03-28"^^xsd:date ;
     dcterms:modified "2025-04-29"^^xsd:date ;
     rdfs:subClassOf nuva:VAL184 ;
-    skos:altLabel "PCV-07F"@en ;
-    skos:notation "VAL192"^^xsd:string .
+    skos:altLabel "PCV-04"@en ;
+    skos:notation "VAL188"^^xsd:string .
 
-nuva:VAL194 a owl:Class ;
-    rdfs:label "Pneumococcal valence, polysaccharide conjugate, serotype 9V"@en ;
+nuva:VAL189 a owl:Class ;
+    rdfs:label "Pneumococcal valence, polysaccharide conjugate, serotype 5"@en ;
     dcterms:created "2022-03-28"^^xsd:date ;
     dcterms:modified "2025-04-29"^^xsd:date ;
     rdfs:subClassOf nuva:VAL184 ;
-    skos:altLabel "PCV-09V"@en ;
-    skos:notation "VAL194"^^xsd:string .
+    skos:altLabel "PCV-05"@en ;
+    skos:notation "VAL189"^^xsd:string .
 
-nuva:VAL198 a owl:Class ;
-    rdfs:label "Pneumococcal valence, polysaccharide conjugate, serotype 14"@en ;
+nuva:VAL200 a owl:Class ;
+    rdfs:label "Pneumococcal valence, polysaccharide conjugate, serotype 18C"@en ;
     dcterms:created "2022-03-28"^^xsd:date ;
     dcterms:modified "2025-04-29"^^xsd:date ;
     rdfs:subClassOf nuva:VAL184 ;
-    skos:altLabel "PCV-14"@en ;
-    skos:notation "VAL198"^^xsd:string .
+    skos:altLabel "PCV-18C"@en ;
+    skos:notation "VAL200"^^xsd:string .
 
-nuva:VAL202 a owl:Class ;
-    rdfs:label "Pneumococcal valence, polysaccharide conjugate, serotype 19F"@en ;
+nuva:VAL201 a owl:Class ;
+    rdfs:label "Pneumococcal valence, polysaccharide conjugate, serotype 19A"@en ;
     dcterms:created "2022-03-28"^^xsd:date ;
     dcterms:modified "2025-04-29"^^xsd:date ;
     rdfs:subClassOf nuva:VAL184 ;
-    skos:altLabel "PCV-19F"@en ;
-    skos:notation "VAL202"^^xsd:string .
-
-nuva:VAL204 a owl:Class ;
-    rdfs:label "Pneumococcal valence, polysaccharide conjugate, serotype 23F"@en ;
-    dcterms:created "2022-03-28"^^xsd:date ;
-    dcterms:modified "2025-04-29"^^xsd:date ;
-    rdfs:subClassOf nuva:VAL184 ;
-    skos:altLabel "PCV-23F"@en ;
-    skos:notation "VAL204"^^xsd:string .
+    skos:altLabel "PCV-19A"@en ;
+    skos:notation "VAL201"^^xsd:string .
 
 nuva:VAC0088 a owl:Class ;
     rdfs:label "DTIPV vaccine, unspecified"@en ;
@@ -15947,6 +15979,54 @@ nuva:VAL079 a owl:Class ;
     rdfs:subClassOf nuva:Valence ;
     skos:altLabel "Rub-LA"@en ;
     skos:notation "VAL079"^^xsd:string .
+
+nuva:VAL191 a owl:Class ;
+    rdfs:label "Pneumococcal valence, polysaccharide conjugate, serotype 6B"@en ;
+    dcterms:created "2022-03-28"^^xsd:date ;
+    dcterms:modified "2025-04-29"^^xsd:date ;
+    rdfs:subClassOf nuva:VAL184 ;
+    skos:altLabel "PCV-06B"@en ;
+    skos:notation "VAL191"^^xsd:string .
+
+nuva:VAL192 a owl:Class ;
+    rdfs:label "Pneumococcal valence, polysaccharide conjugate, serotype 7F"@en ;
+    dcterms:created "2022-03-28"^^xsd:date ;
+    dcterms:modified "2025-04-29"^^xsd:date ;
+    rdfs:subClassOf nuva:VAL184 ;
+    skos:altLabel "PCV-07F"@en ;
+    skos:notation "VAL192"^^xsd:string .
+
+nuva:VAL194 a owl:Class ;
+    rdfs:label "Pneumococcal valence, polysaccharide conjugate, serotype 9V"@en ;
+    dcterms:created "2022-03-28"^^xsd:date ;
+    dcterms:modified "2025-04-29"^^xsd:date ;
+    rdfs:subClassOf nuva:VAL184 ;
+    skos:altLabel "PCV-09V"@en ;
+    skos:notation "VAL194"^^xsd:string .
+
+nuva:VAL198 a owl:Class ;
+    rdfs:label "Pneumococcal valence, polysaccharide conjugate, serotype 14"@en ;
+    dcterms:created "2022-03-28"^^xsd:date ;
+    dcterms:modified "2025-04-29"^^xsd:date ;
+    rdfs:subClassOf nuva:VAL184 ;
+    skos:altLabel "PCV-14"@en ;
+    skos:notation "VAL198"^^xsd:string .
+
+nuva:VAL202 a owl:Class ;
+    rdfs:label "Pneumococcal valence, polysaccharide conjugate, serotype 19F"@en ;
+    dcterms:created "2022-03-28"^^xsd:date ;
+    dcterms:modified "2025-04-29"^^xsd:date ;
+    rdfs:subClassOf nuva:VAL184 ;
+    skos:altLabel "PCV-19F"@en ;
+    skos:notation "VAL202"^^xsd:string .
+
+nuva:VAL204 a owl:Class ;
+    rdfs:label "Pneumococcal valence, polysaccharide conjugate, serotype 23F"@en ;
+    dcterms:created "2022-03-28"^^xsd:date ;
+    dcterms:modified "2025-04-29"^^xsd:date ;
+    rdfs:subClassOf nuva:VAL184 ;
+    skos:altLabel "PCV-23F"@en ;
+    skos:notation "VAL204"^^xsd:string .
 
 nuva:VAC0345 a owl:Class ;
     rdfs:label "Haemophilus influenzae type b (PRP-T) conjugated to tetanus toxoid vaccine, unspecified"@en ;
@@ -16339,14 +16419,6 @@ nuva:VAC0130 a owl:Class ;
     skos:notation "0130"^^nuva:NUVACode,
         "VAC0130"^^xsd:string .
 
-nuva:VAL185 a owl:Class ;
-    rdfs:label "Pneumococcal valence, polysaccharide unconjugated, unspecified"@en ;
-    dcterms:created "2022-03-27"^^xsd:date ;
-    dcterms:modified "2025-04-29"^^xsd:date ;
-    rdfs:subClassOf nuva:VAL105 ;
-    skos:altLabel "PPSV"@en ;
-    skos:notation "VAL185"^^xsd:string .
-
 nuva:VAC0137 a owl:Class ;
     rdfs:label "DT vaccine, unspecified"@en ;
     nuvs:containsValence nuva:VAL067,
@@ -16356,6 +16428,14 @@ nuva:VAC0137 a owl:Class ;
     rdfs:subClassOf nuva:Vaccine ;
     skos:notation "0137"^^nuva:NUVACode,
         "VAC0137"^^xsd:string .
+
+nuva:VAL185 a owl:Class ;
+    rdfs:label "Pneumococcal valence, polysaccharide unconjugated, unspecified"@en ;
+    dcterms:created "2022-03-27"^^xsd:date ;
+    dcterms:modified "2025-04-29"^^xsd:date ;
+    rdfs:subClassOf nuva:VAL105 ;
+    skos:altLabel "PPSV"@en ;
+    skos:notation "VAL185"^^xsd:string .
 
 nuva:VAL184 a owl:Class ;
     rdfs:label "Pneumococcus valence, conjugated polysaccharide, monovalent"@en ;

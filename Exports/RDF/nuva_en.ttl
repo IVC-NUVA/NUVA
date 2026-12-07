@@ -3130,7 +3130,7 @@ Other names: TAK-003; DENVAX"""@en .
 
 <http://ivci.org/NUVA/VAC1550> rdfs:label "Tick-borne encephalitis vaccine, whole-virus inactivated, K23 strain, 0,25 mL"@en .
 
-<http://ivci.org/NUVA/VAC1551> rdfs:label "Pneumococcal unconjugated polysaccharide vaccine, 23-valent, serotypes 1, 2, 3, 4, 5, 6B, 7F, 8, 9N, 9V, 10A, 11A, 12F, 14, 15B, 17F, 18C, 19A, 19F, 20, 22F, 23F and 33F"@en .
+<http://ivci.org/NUVA/VAC1551> rdfs:comment "Pneumococcal polysaccharide conjugate vaccine, 13-valent, adsorbed, serotypes 1, 3, 4 , 5, 6A, 6B, 7F, 9V, 14, 18C, 19A, 19F and 23F"@en .
 
 <http://ivci.org/NUVA/VAC1552> rdfs:label "Diphtheria vaccine (anatoxin, standard dose), tetanus vaccine (anatoxin) and hepatitis B vaccine"@en .
 
@@ -3147,6 +3147,17 @@ Other names: TAK-003; DENVAX"""@en .
 <http://ivci.org/NUVA/VAC1560> rdfs:comment "Recombinant hepatitis B vaccine, adult dose"@en .
 
 <http://ivci.org/NUVA/VAC1561> rdfs:comment "Recombinant hepatitis B vaccine, paediatric dose"@en .
+
+<http://ivci.org/NUVA/VAC1562> rdfs:label "Poliomyelitis nOPV2 Sabin monovalent oral vaccine type 2, unspecified"@en ;
+    rdfs:comment "Monovalent oral polio vaccine, type 2 – nOPV2, unspecified"@en .
+
+<http://ivci.org/NUVA/VAC1563> rdfs:comment "Pneumococcal conjugated polysaccharide vaccine, 14-valent, serotypes 1, 3, 4, 5, 6B, 7F, 9V, 14, 18C, 19A, 19F, 23F, 22F and 33F"@en .
+
+<http://ivci.org/NUVA/VAC1564> rdfs:label "Pneumococcal unconjugated polysaccharide vaccine, 23-valent, serotypes 1, 2, 3, 4, 5, 6B, 7F, 8, 9N, 9V, 10A, 11A, 12F, 14, 15B, 17F, 18C, 19A, 19F, 20, 22F, 23F, 25F and 33F"@en .
+
+<http://ivci.org/NUVA/VAC1565> rdfs:label "Smallpox vaccine, unspecified"@en .
+
+<http://ivci.org/NUVA/VAC1566> rdfs:label "Pneumococcal conjugated polysaccharide vaccine, 14-valent, serotypes 1, 3, 4, 5, 6B, 7F, 9V, 14, 18C, 19A, 19F, 22F, 23F and 33F"@en .
 
 <http://ivci.org/NUVA/VAL000> rdfs:label "Parent for deprecated valences"@en .
 
@@ -4049,4 +4060,10 @@ Other names: TAK-003; DENVAX"""@en .
 <http://ivci.org/NUVA/VAL449> rdfs:label "Influenza valence, RNA-based, trivalent, unspecified"@en .
 
 <http://ivci.org/NUVA/VAL450> rdfs:label "Non-HPV-related squamous cell carcinomas of the head and neck valence, unspecified"@en .
+
+<http://ivci.org/NUVA/VAL451> rdfs:label "Polio valence, live attenuated, new generation, oral, monovalent, no further details given"@en .
+
+<http://ivci.org/NUVA/VAL452> rdfs:label "Valence poliomyelitis, live attenuated, new generation, oral, monovalent, type 2"@en .
+
+<http://ivci.org/NUVA/VAL453> rdfs:label "Pneumococcal valence, polysaccharide unconjugated, serotype 25F"@en .
 
